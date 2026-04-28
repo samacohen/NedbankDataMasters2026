@@ -54,7 +54,8 @@
 8. Financials aggregates: NetInterestIncome and NetInterestRevenue mean/std/sum per customer per product type
 9. Hand-crafted interactions: 10–20 interactions with documented rationale (e.g. `income_bracket × txn_freq_3m` because high-income customers' baseline frequency scales differently)
 10. **All identifier columns explicitly dropped via `df = df.drop(columns=[...])`** — UniqueID, AccountID, BirthDate, raw timestamps. Verified by asserting no string-typed columns remain in feature matrix.
-11. Feature matrix exported as parquet (or numpy) for reuse across modeling iterations
+11. **Multicollinearity pruning (closing step):** compute pairwise correlations on training set only. For each pair |corr(a,b)| > 0.95, drop whichever has lower |corr(feature, target)|. Document pruned features in `artifacts/models/feature_pruning.json`.
+12. Feature matrix exported as parquet (or numpy) for reuse across modeling iterations
 
 ### Phase 4 — Lasso Modeling
 

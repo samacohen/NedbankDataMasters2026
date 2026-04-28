@@ -1,0 +1,70 @@
+
+======================================================================
+Phase 2: Baseline submissions
+======================================================================
+  train=8360  test=3584  txn=18,017,073
+
+======================================================================
+P2-02: build synthetic temporal holdout
+======================================================================
+  built holdout for 11944 customers
+  holdout target stats (Aug-Oct 2015 txn count):
+    count   : 11944.00
+    mean    : 141.98
+    std     : 155.83
+    min     : 0.00
+    25%     : 35.00
+    50%     : 100.00
+    75%     : 195.00
+    max     : 4340.00
+  → saved /home/sam/Code/jobs/nedbank/artifacts/eda/holdout_features.parquet
+
+  sanity: actual target (Nov-Jan) vs synthetic target (Aug-Oct) on train:
+    actual    mean= 144.97 median= 102.00
+    synthetic mean= 141.86 median=  99.00
+    pearson(actual, synthetic) = 0.9436
+    pearson(log1p actual, log1p synthetic) = 0.9287
+    → if these are close to 1, synthetic holdout is a faithful proxy
+
+  real lag-3m (Aug-Oct 2015 txn count) computed for 11944 customers
+
+======================================================================
+P2-03: Baseline B1 — global mean of train target
+======================================================================
+  global mean of train target: 144.97
+  RMSLE on synthetic holdout (train customers, Aug-Oct target): 1.4369
+  RMSLE on actual train target (Nov-Jan):                       1.3874
+  ✓ B1_global_mean: wrote B1_global_mean__raw_local.csv + B1_global_mean__log1p_zindi.csv
+    pred stats: min=144.97 max=144.97 mean=144.97 median=144.97
+
+======================================================================
+P2-03: Baseline B2 — per-customer carry-forward (lag-3m txn count)
+======================================================================
+  RMSLE on synthetic holdout (predict May-Jul → Aug-Oct):  0.5723
+  RMSLE on actual train target (predict Aug-Oct → Nov-Jan): 0.4826
+  test pred stats: min=0 max=4340 mean=142.26 median=101
+  ✓ B2_carry_forward: wrote B2_carry_forward__raw_local.csv + B2_carry_forward__log1p_zindi.csv
+    pred stats: min=0.00 max=4340.00 mean=142.26 median=101.00
+
+======================================================================
+P2 sanity: dual-format submission validation
+======================================================================
+  B2 raw-format CSV rows: 3584 (expect 3584)
+  B2 pred order matches Test.csv order: True
+  B2 log1p-format CSV rows: 3584 (expect 3584)
+  B2 log1p submission stats: min=0.0000 max=8.3759 mean=4.3554
+
+======================================================================
+P2 summary
+======================================================================
+        baseline  rmsle_synthetic_holdout  rmsle_train_actual
+  B1 global mean                 1.436893            1.387399
+B2 carry-forward                 0.572344            0.482648
+
+  → saved /home/sam/Code/jobs/nedbank/artifacts/models/baseline_summary.json
+
+Next step: Sam manually uploads:
+  → artifacts/submissions/B1_global_mean__log1p_zindi.csv  to  https://zindi.africa/competitions/...
+  → artifacts/submissions/B2_carry_forward__log1p_zindi.csv  to  https://zindi.africa/competitions/...
+
+Both files are in Zindi format (log1p-transformed). Submit B2 first - it should be far stronger.

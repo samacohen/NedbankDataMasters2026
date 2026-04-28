@@ -29,6 +29,7 @@
 - [ ] **FEAT-09**: Financials aggregates — NetInterestIncome and NetInterestRevenue per customer per product
 - [ ] **FEAT-10**: Hand-crafted interaction features — income × txn frequency, age × txn frequency, etc., each with documented rationale (no combinatorial blow-up)
 - [ ] **FEAT-11**: ALL identifier columns explicitly dropped before model input — UniqueID, AccountID, BirthDate, raw timestamps
+- [ ] **FEAT-12**: Feature-to-feature correlation pruning. Training set only. For each pair (a,b) with |corr(a,b)| > threshold (e.g. 0.95), drop whichever has lower |corr(a, target)|. Documents which features were pruned and why.
 
 ## Modeling
 

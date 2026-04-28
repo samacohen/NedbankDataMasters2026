@@ -1,0 +1,17 @@
+{
+  "B1_global_mean": {
+    "rmsle_synthetic_holdout": 1.43689304058967,
+    "rmsle_train_actual": 1.3873990458607899,
+    "global_mean": 144.96901913875598
+  },
+  "B2_carry_forward": {
+    "rmsle_synthetic_holdout": 0.5723441350237831,
+    "rmsle_train_actual": 0.4826477727117085,
+    "test_pred_mean": 142.25809151785714,
+    "test_pred_median": 101.0
+  },
+  "synthetic_holdout_correlation_with_actual": {
+    "pearson": 0.943624195505236,
+    "log_pearson": 0.9286878865845233
+  }
+}

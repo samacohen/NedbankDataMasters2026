@@ -3,14 +3,14 @@
 **Project:** Nedbank Transaction Volume Forecasting Challenge
 **Started:** 2026-04-28
 **Submission deadline:** 2026-05-03
-**Current phase:** Phase 2 — Baseline + Submission Plumbing (next up)
+**Current phase:** Phase 3 — Feature Engineering (next up)
 
 ## Phase status
 
 | # | Phase | Status |
 |---|-------|--------|
 | 1 | EDA + Data Quality | ✓ complete |
-| 2 | Baseline + Submission Plumbing | next up |
+| 2 | Baseline + Submission Plumbing | ✓ complete (awaiting Sam's manual upload) |
 | 3 | Feature Engineering | pending |
 | 4 | Lasso Modeling | pending |
 | 4b | LightGBM Pivot (conditional) | conditional |
@@ -18,7 +18,24 @@
 
 ## Active work
 
-- Phase 2 — baseline submissions + temporal holdout setup
+- Phase 3 — feature engineering
+
+## Phase 2 findings (key takeaways)
+
+| Baseline | Synthetic holdout RMSLE | Actual train RMSLE (proxy for LB) |
+|----------|-------------------------|-----------------------------------|
+| B1 global mean | 1.4369 | 1.3874 |
+| B2 carry-forward (lag-3m) | 0.5723 | **0.4826** |
+
+**Key observations:**
+1. **B2 should land around 0.48 on the public LB** — strong starting point with zero modeling.
+2. Synthetic holdout systematically OVER-estimates RMSLE by ~0.10 vs actual-target evaluation. The Aug-Oct → Nov-Jan transition seems to involve more behavioural growth than May-Jul → Aug-Oct. **Add ~0.10 RMSLE buffer when comparing val signal to LB position.**
+3. pearson(actual_train_target, synthetic_holdout_target) = 0.94 — synthetic proxy is faithful for ranking.
+4. Test customer carry-forward predictions: range 0–4340, median 101, mean 142. Some customers have 0 txns in last 3 months → predicted 0.
+
+**Sam's manual step:** upload to Zindi:
+- `artifacts/submissions/B1_global_mean__log1p_zindi.csv`
+- `artifacts/submissions/B2_carry_forward__log1p_zindi.csv`
 
 ## Phase 1 findings (key takeaways)
 
@@ -60,3 +77,5 @@
 | 2026-04-28 | LightGBM as Phase 4b pivot only | Avoid dual-track maintenance |
 | 2026-04-28 | Phase 1 EDA: lag-3m → 0.93 log-pearson with target | Adjust Phase 3 priorities: heavy recency (1-6m windows), deprioritise holiday-window history (FEAT-06), add per-month resolution within last 6m |
 | 2026-04-28 | BirthDate has implausible values | Cap age [0,110], add `birthdate_implausible` flag |
+| 2026-04-28 | B2 carry-forward → 0.48 actual RMSLE | This is the FLOOR our Lasso pipeline must beat |
+| 2026-04-28 | Synthetic holdout overestimates RMSLE by ~0.10 vs actual | Apply buffer when interpreting val signal vs LB |
