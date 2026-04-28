@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Competition data (large, redistributable per CC-BY-SA but no need to commit)
+*.parquet
+*.zip
+transactions_features.*
+financials_features.*
+demographics_clean.*
+
+# Submissions and large model artifacts
+artifacts/submissions/*.csv
+artifacts/models/*.pkl
+artifacts/models/*.joblib
+
+# But DO commit small EDA outputs and feature lists
+!artifacts/eda/.gitkeep
+!artifacts/models/.gitkeep
+!artifacts/submissions/.gitkeep
