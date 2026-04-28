@@ -1,0 +1,89 @@
+{
+  "params": {
+    "objective": "regression",
+    "metric": "rmse",
+    "learning_rate": 0.015,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 30,
+    "feature_fraction": 0.9,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 5,
+    "lambda_l1": 0.1,
+    "lambda_l2": 0.1,
+    "verbose": -1,
+    "seed": 42
+  },
+  "stage1_importance_seeds": 3,
+  "stage2_topk_sweep": [
+    {
+      "k": 300,
+      "best_iter": 513,
+      "val_rmsle": 0.38185119023342284
+    },
+    {
+      "k": 200,
+      "best_iter": 519,
+      "val_rmsle": 0.3821876811174385
+    },
+    {
+      "k": 100,
+      "best_iter": 410,
+      "val_rmsle": 0.38240522702105284
+    },
+    {
+      "k": 150,
+      "best_iter": 400,
+      "val_rmsle": 0.3828748789370357
+    },
+    {
+      "k": 50,
+      "best_iter": 490,
+      "val_rmsle": 0.3839022136607365
+    },
+    {
+      "k": 75,
+      "best_iter": 420,
+      "val_rmsle": 0.38422524107076356
+    },
+    {
+      "k": 397,
+      "best_iter": 409,
+      "val_rmsle": 0.3846528041491842
+    },
+    {
+      "k": 30,
+      "best_iter": 491,
+      "val_rmsle": 0.38485352752785035
+    },
+    {
+      "k": 20,
+      "best_iter": 336,
+      "val_rmsle": 0.3877841266829806
+    }
+  ],
+  "stage2_best_k": 300,
+  "stage2_best_val_rmsle": 0.38185119023342284,
+  "stage3_n_seeds": 5,
+  "stage3_seed_results": [
+    {
+      "seed": 0
+    },
+    {
+      "seed": 1
+    },
+    {
+      "seed": 2
+    },
+    {
+      "seed": 3
+    },
+    {
+      "seed": 4
+    }
+  ],
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L4_lgbm_topk__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L4_lgbm_topk__log1p_zindi.csv"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "n_folds": 5,
+  "params": {
+    "objective": "regression",
+    "metric": "rmse",
+    "learning_rate": 0.015,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 30,
+    "feature_fraction": 0.9,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 5,
+    "lambda_l1": 0.1,
+    "lambda_l2": 0.1,
+    "verbose": -1,
+    "seed": 42
+  },
+  "fold_scores": [
+    {
+      "fold": 1,
+      "best_iter": 444,
+      "val_rmsle": 0.3918477581256661,
+      "n_train": 6688,
+      "n_val": 1672
+    },
+    {
+      "fold": 2,
+      "best_iter": 326,
+      "val_rmsle": 0.3777367045182042,
+      "n_train": 6688,
+      "n_val": 1672
+    },
+    {
+      "fold": 3,
+      "best_iter": 326,
+      "val_rmsle": 0.38344836725056475,
+      "n_train": 6688,
+      "n_val": 1672
+    },
+    {
+      "fold": 4,
+      "best_iter": 471,
+      "val_rmsle": 0.38960382020570256,
+      "n_train": 6688,
+      "n_val": 1672
+    },
+    {
+      "fold": 5,
+      "best_iter": 345,
+      "val_rmsle": 0.356574343949319,
+      "n_train": 6688,
+      "n_val": 1672
+    }
+  ],
+  "fold_mean_val_rmsle": 0.37984219880989134,
+  "fold_std_val_rmsle": 0.012635294484951605,
+  "oof_rmsle": 0.3800522946430589,
+  "n_features": 300,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L5_lgbm_kfold__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L5_lgbm_kfold__log1p_zindi.csv"
+  }
+}

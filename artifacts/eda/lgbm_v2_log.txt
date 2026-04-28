@@ -1,0 +1,38 @@
+
+======================================================================
+Phase 4g — LightGBM on v2 (enriched) features, L3-style training
+======================================================================
+  features: 463
+
+======================================================================
+Stage 1 — find best_iter via 80/20 split (single sanity)
+======================================================================
+  sanity: best_iter=465, val_rmsle=0.37637
+  vs L3 baseline val (0.38893) — improvement +0.01256
+
+======================================================================
+Stage 2 — multi-seed bagging on FULL train (7 seeds, best_iter=488)
+======================================================================
+  seed=0  in-bag val rmsle=0.26140
+  seed=1  in-bag val rmsle=0.25980
+  seed=2  in-bag val rmsle=0.25918
+  seed=3  in-bag val rmsle=0.26021
+  seed=4  in-bag val rmsle=0.26093
+  seed=5  in-bag val rmsle=0.25918
+  seed=6  in-bag val rmsle=0.26032
+
+  averaged test pred: min=1.98 max=1000.81 mean=138.27 median=101.15
+  averaged in-bag val rmsle: 0.25941
+  ✓ L7_lgbm_v2: wrote L7_lgbm_v2__raw_local.csv + L7_lgbm_v2__log1p_zindi.csv
+    pred stats: min=1.98 max=1000.81 mean=138.27 median=101.15
+
+======================================================================
+Phase 4g summary
+======================================================================
+  features used        : 463 (66 new vs L3's 397)
+  best_iter (sentinel) : 465
+  sentinel val RMSLE   : 0.37637
+  averaged val RMSLE   : 0.25941
+  L3 was               : 0.38893 sentinel, 0.398 LB
+
+  Sam: upload artifacts/submissions/L7_lgbm_v2__log1p_zindi.csv

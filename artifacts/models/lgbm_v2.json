@@ -1,0 +1,26 @@
+{
+  "params": {
+    "objective": "regression",
+    "metric": "rmse",
+    "learning_rate": 0.015,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 30,
+    "feature_fraction": 0.9,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 5,
+    "lambda_l1": 0.1,
+    "lambda_l2": 0.1,
+    "verbose": -1,
+    "seed": 42
+  },
+  "best_iter_sentinel": 465,
+  "sentinel_val_rmsle": 0.37637305419459066,
+  "n_features": 463,
+  "n_seeds_bag": 7,
+  "averaged_in_bag_val_rmsle": 0.25941034755627,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L7_lgbm_v2__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L7_lgbm_v2__log1p_zindi.csv"
+  }
+}

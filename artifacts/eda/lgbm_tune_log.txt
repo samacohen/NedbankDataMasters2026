@@ -11,3 +11,40 @@ Stage A — hyperparameter sweep (held-out 20% val)
   smaller_trees_more_l2           best_iter=  215  val_rmsle=0.38519
   slow_lr_smaller                 best_iter=  422  val_rmsle=0.38342
   very_regularized                best_iter=  384  val_rmsle=0.38382
+  deeper_more_l1                  best_iter=  166  val_rmsle=0.38359
+  hist_max_bin                    best_iter=  175  val_rmsle=0.38489
+
+  best config: slow_lr_smaller, val_rmsle=0.38342
+
+  ranked configs:
+    0.38342  slow_lr_smaller
+    0.38359  deeper_more_l1
+    0.38382  very_regularized
+    0.38404  smaller_trees
+    0.38489  hist_max_bin
+    0.38519  smaller_trees_more_l2
+    0.38893  baseline_v1
+
+======================================================================
+Stage B — multi-seed bagging on slow_lr_smaller (5 seeds)
+======================================================================
+  seed=0  val_rmsle (refit on full, predict on val held-out by selection split)=0.27784
+  seed=1  val_rmsle (refit on full, predict on val held-out by selection split)=0.27426
+  seed=2  val_rmsle (refit on full, predict on val held-out by selection split)=0.27561
+  seed=3  val_rmsle (refit on full, predict on val held-out by selection split)=0.27529
+  seed=4  val_rmsle (refit on full, predict on val held-out by selection split)=0.27586
+
+  averaged test pred stats: min=2.00 max=993.66 mean=137.98 median=100.79
+  ✓ L3_lgbm_tuned: wrote L3_lgbm_tuned__raw_local.csv + L3_lgbm_tuned__log1p_zindi.csv
+    pred stats: min=2.00 max=993.66 mean=137.98 median=100.79
+
+======================================================================
+Phase 4c summary
+======================================================================
+  best config              : slow_lr_smaller
+  Stage A val RMSLE         : 0.38342
+  baseline (single seed)   : 0.38893 (worst)
+  multi-seed bag of 5     : (test predictions averaged)
+  projected public LB      : ~0.3924
+
+  Sam: upload artifacts/submissions/L3_lgbm_tuned__log1p_zindi.csv

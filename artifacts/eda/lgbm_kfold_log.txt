@@ -1,0 +1,38 @@
+
+======================================================================
+Phase 4e — LightGBM 5-fold CV + fold averaging
+======================================================================
+  using top-K=300 from 04d
+
+======================================================================
+Running 5-fold CV
+======================================================================
+  fold 1: best_iter=  444  val_rmsle=0.39185  (n_train=6688)
+  fold 2: best_iter=  326  val_rmsle=0.37774  (n_train=6688)
+  fold 3: best_iter=  326  val_rmsle=0.38345  (n_train=6688)
+  fold 4: best_iter=  471  val_rmsle=0.38960  (n_train=6688)
+  fold 5: best_iter=  345  val_rmsle=0.35657  (n_train=6688)
+
+======================================================================
+CV summary
+======================================================================
+  fold-mean val RMSLE : 0.37984 ± 0.01264
+  OOF RMSLE (all 8360): 0.38005
+  This is a more stable estimate than the single 80/20 split.
+
+  averaged test preds: min=2.00 max=927.10 mean=137.46 median=100.98
+  ✓ L5_lgbm_kfold: wrote L5_lgbm_kfold__raw_local.csv + L5_lgbm_kfold__log1p_zindi.csv
+    pred stats: min=2.00 max=927.10 mean=137.46 median=100.98
+
+======================================================================
+Phase 4e summary
+======================================================================
+  features used        : 300
+  fold-mean val RMSLE  : 0.37984
+  OOF RMSLE            : 0.38005
+  vs single-split val  : 0.38185 (k=300 from 04d)
+  Projected public LB  : ~0.3891
+  Top 25 cutoff        : 0.379
+  Gap to top 25        : +0.0101
+
+  Sam: upload artifacts/submissions/L5_lgbm_kfold__log1p_zindi.csv

@@ -1,0 +1,83 @@
+
+======================================================================
+Phase 4d — LightGBM importance-ranked top-K feature selection
+======================================================================
+
+======================================================================
+Stage 1 — feature importance via 3-seed averaging
+======================================================================
+  importance computed across 3 seeds
+  features with zero gain: 172
+  top 30 by averaged gain:
+      1. txn_count_2m                                   gain=120673.0
+      2. txn_count_m01                                  gain=73999.5
+      3. txn_count_1m                                   gain=47706.3
+      4. txn_count_3m                                   gain=16411.9
+      5. txn_count_6m                                   gain=10088.3
+      6. type_transfers_payments_count_3m               gain=5744.4
+      7. txn_count_12m                                  gain=4400.1
+      8. int_entropy_x_count3m                          gain=2132.7
+      9. CustomerBankingType_PRIMARY                    gain=975.7
+     10. type_transfers_payments_count_6m               gain=939.9
+     11. txn_count_cv_12m                               gain=899.7
+     12. txn_count_m10                                  gain=690.2
+     13. txn_abs_amount_sum_1m                          gain=679.6
+     14. txn_abs_amount_m01                             gain=615.5
+     15. int_freq_ratio_3m_12m                          gain=610.5
+     16. bal_min_all                                    gain=570.5
+     17. txn_amount_mean_3m                             gain=528.4
+     18. int_recency_ratio_1m_3m                        gain=524.4
+     19. age_capped                                     gain=514.7
+     20. int_tenure_x_count3m                           gain=477.1
+     21. days_since_first_txn                           gain=464.2
+     22. int_age_x_count3m                              gain=429.7
+     23. txn_abs_amount_m05                             gain=427.4
+     24. txn_count_m11                                  gain=422.1
+     25. txn_count_all                                  gain=421.2
+     26. txn_count_m04                                  gain=408.1
+     27. txn_amount_std_1m                              gain=357.2
+     28. txn_abs_amount_sum_2m                          gain=353.4
+     29. bal_last                                       gain=341.3
+     30. days_since_last_txn                            gain=338.4
+
+======================================================================
+Stage 2 — top-K sweep over K in [20, 30, 50, 75, 100, 150, 200, 300, 397]
+======================================================================
+  k=  20  best_iter=  336  val_rmsle=0.38778
+  k=  30  best_iter=  491  val_rmsle=0.38485
+  k=  50  best_iter=  490  val_rmsle=0.38390
+  k=  75  best_iter=  420  val_rmsle=0.38423
+  k= 100  best_iter=  410  val_rmsle=0.38241
+  k= 150  best_iter=  400  val_rmsle=0.38287
+  k= 200  best_iter=  519  val_rmsle=0.38219
+  k= 300  best_iter=  513  val_rmsle=0.38185
+  k= 397  best_iter=  409  val_rmsle=0.38465
+
+  best K: 300 → val_rmsle 0.38185, best_iter 513
+
+======================================================================
+Stage 3 — multi-seed bagging on K=300 (5 seeds)
+======================================================================
+  seed=0  in-bag val rmsle=0.26306
+  seed=1  in-bag val rmsle=0.26198
+  seed=2  in-bag val rmsle=0.26185
+  seed=3  in-bag val rmsle=0.26059
+  seed=4  in-bag val rmsle=0.26218
+
+  averaged test pred: min=1.87 max=1024.75 mean=138.28 median=100.45
+  averaged in-bag val rmsle: 0.26126
+  ✓ L4_lgbm_topk: wrote L4_lgbm_topk__raw_local.csv + L4_lgbm_topk__log1p_zindi.csv
+    pred stats: min=1.87 max=1024.75 mean=138.28 median=100.45
+
+======================================================================
+Phase 4d summary
+======================================================================
+  best K                : 300 features (of 397)
+  Stage 2 val RMSLE     : 0.38185
+  vs Stage 0 (all)      : +0.00593
+  Multi-seed averaging  : 5 seeds
+  Projected public LB   : ~0.3909
+  Top 25 cutoff         : 0.379
+  Gap to top 25         : +0.0119
+
+  Sam: upload artifacts/submissions/L4_lgbm_topk__log1p_zindi.csv

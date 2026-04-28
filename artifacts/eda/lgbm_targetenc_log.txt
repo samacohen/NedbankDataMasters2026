@@ -1,0 +1,52 @@
+
+======================================================================
+Phase 4f — LightGBM with out-of-fold target encoding
+======================================================================
+  train rows: 8360, test rows: 3584
+  numeric features: 397
+  categoricals to target-encode: ['IncomeCategory', 'OccupationCategory', 'IndustryCategory', 'ResidentialCityName', 'CountryCodeNationality', 'MaritalStatus', 'CustomerBankingType', 'ClientType', 'CustomerOnboardingChannel', 'CertificationTypeDescription']
+
+======================================================================
+Building out-of-fold target encoding (5-fold)
+======================================================================
+  IncomeCategory                       unique=   8  oof mean=4.389  oof std=0.371
+  OccupationCategory                   unique=  18  oof mean=4.387  oof std=0.329
+  IndustryCategory                     unique=  18  oof mean=4.384  oof std=0.305
+  ResidentialCityName                  unique= 476  oof mean=4.421  oof std=0.119
+  CountryCodeNationality               unique=  63  oof mean=4.387  oof std=0.046
+  MaritalStatus                        unique=   4  oof mean=4.387  oof std=0.289
+  CustomerBankingType                  unique=   4  oof mean=4.398  oof std=0.582
+  ClientType                           unique=   4  oof mean=4.390  oof std=0.382
+  CustomerOnboardingChannel            unique=   4  oof mean=4.387  oof std=0.099
+  CertificationTypeDescription         unique=   5  oof mean=4.387  oof std=0.294
+
+  combined feature matrix: (8360, 407) (407 columns)
+
+======================================================================
+5-fold CV LightGBM with target-encoded features (407 cols)
+======================================================================
+  fold 1: best_iter=  437  val_rmsle=0.39054
+  fold 2: best_iter=  446  val_rmsle=0.37742
+  fold 3: best_iter=  299  val_rmsle=0.38794
+  fold 4: best_iter=  453  val_rmsle=0.38987
+  fold 5: best_iter=  308  val_rmsle=0.35860
+
+  fold-mean val RMSLE : 0.38087 ± 0.01210
+  OOF RMSLE           : 0.38106
+  test pred stats     : min=2.02 max=930.61 mean=137.39 median=100.98
+  ✓ L6_lgbm_targetenc: wrote L6_lgbm_targetenc__raw_local.csv + L6_lgbm_targetenc__log1p_zindi.csv
+    pred stats: min=2.02 max=930.61 mean=137.39 median=100.98
+
+  target-encoded columns added: 10
+
+======================================================================
+Phase 4f summary
+======================================================================
+  features used        : 407 (10 target-encoded)
+  fold-mean val RMSLE  : 0.38087
+  OOF RMSLE            : 0.38106
+  Projected public LB  : ~0.3901
+  Top 25 cutoff        : 0.379
+  Gap to top 25        : +0.0111
+
+  Sam: upload artifacts/submissions/L6_lgbm_targetenc__log1p_zindi.csv

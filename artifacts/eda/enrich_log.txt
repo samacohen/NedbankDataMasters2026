@@ -1,0 +1,28 @@
+
+======================================================================
+Phase 3c — Feature enrichment (batch, weekly, reversal, activity)
+======================================================================
+
+======================================================================
+Enriching synthetic (cutoff 2015-07-31)
+======================================================================
+    [BATCH] TransactionBatchDescription windowed
+      8 batch types: ['Credit/Debit Service', 'Digital Banking Fees', 'Not Disclosed / Unknown', 'Other / Unclassified', 'Other Charges', 'System Defined', 'Transaction Service Fees', 'Unallocated']
+    [WEEKLY] per-week counts/amounts last 4/8/12 weeks
+    [REVERSAL] reversal type counts
+    [ACTIVITY] active txn days per window
+    [ENRICHMENT] 66 new features built
+  → saved /home/sam/Code/jobs/nedbank/artifacts/features/synthetic_features_v2.parquet  shape=(11944, 464)
+     66 new features added
+
+======================================================================
+Enriching real (cutoff 2015-10-31)
+======================================================================
+    [BATCH] TransactionBatchDescription windowed
+      8 batch types: ['Credit/Debit Service', 'Digital Banking Fees', 'Not Disclosed / Unknown', 'Other / Unclassified', 'Other Charges', 'System Defined', 'Transaction Service Fees', 'Unallocated']
+    [WEEKLY] per-week counts/amounts last 4/8/12 weeks
+    [REVERSAL] reversal type counts
+    [ACTIVITY] active txn days per window
+    [ENRICHMENT] 66 new features built
+  → saved /home/sam/Code/jobs/nedbank/artifacts/features/real_features_v2.parquet  shape=(11944, 464)
+     66 new features added

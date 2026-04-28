@@ -1,0 +1,109 @@
+{
+  "stage_a_sweep": [
+    {
+      "config": "slow_lr_smaller",
+      "params": {
+        "learning_rate": 0.015,
+        "num_leaves": 31,
+        "min_child_samples": 30
+      },
+      "best_iter": 422,
+      "val_rmsle": 0.3834225085830675
+    },
+    {
+      "config": "deeper_more_l1",
+      "params": {
+        "num_leaves": 127,
+        "min_child_samples": 30,
+        "lambda_l1": 1.0,
+        "lambda_l2": 0.5
+      },
+      "best_iter": 166,
+      "val_rmsle": 0.3835857300971271
+    },
+    {
+      "config": "very_regularized",
+      "params": {
+        "num_leaves": 31,
+        "min_child_samples": 100,
+        "lambda_l1": 0.5,
+        "lambda_l2": 1.0,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 0.8
+      },
+      "best_iter": 384,
+      "val_rmsle": 0.3838207679203297
+    },
+    {
+      "config": "smaller_trees",
+      "params": {
+        "num_leaves": 31,
+        "min_child_samples": 50
+      },
+      "best_iter": 217,
+      "val_rmsle": 0.38403791211987076
+    },
+    {
+      "config": "hist_max_bin",
+      "params": {
+        "num_leaves": 63,
+        "min_child_samples": 30,
+        "max_bin": 511,
+        "lambda_l2": 0.5
+      },
+      "best_iter": 175,
+      "val_rmsle": 0.38489003032204067
+    },
+    {
+      "config": "smaller_trees_more_l2",
+      "params": {
+        "num_leaves": 31,
+        "min_child_samples": 50,
+        "lambda_l2": 1.0
+      },
+      "best_iter": 215,
+      "val_rmsle": 0.38518772152272207
+    },
+    {
+      "config": "baseline_v1",
+      "params": {},
+      "best_iter": 231,
+      "val_rmsle": 0.38892930883362936
+    }
+  ],
+  "best_config_name": "slow_lr_smaller",
+  "best_config_params": {
+    "learning_rate": 0.015,
+    "num_leaves": 31,
+    "min_child_samples": 30
+  },
+  "best_iter": 422,
+  "stage_a_val_rmsle": 0.3834225085830675,
+  "stage_b_seed_results": [
+    {
+      "seed": 0,
+      "val_rmsle": 0.2778378046400947
+    },
+    {
+      "seed": 1,
+      "val_rmsle": 0.27426110752996086
+    },
+    {
+      "seed": 2,
+      "val_rmsle": 0.2756108803442715
+    },
+    {
+      "seed": 3,
+      "val_rmsle": 0.2752858682378862
+    },
+    {
+      "seed": 4,
+      "val_rmsle": 0.27586045067838594
+    }
+  ],
+  "n_seeds": 5,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L3_lgbm_tuned__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L3_lgbm_tuned__log1p_zindi.csv"
+  }
+}

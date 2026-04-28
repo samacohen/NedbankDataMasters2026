@@ -1,0 +1,66 @@
+{
+  "categoricals": [
+    "IncomeCategory",
+    "OccupationCategory",
+    "IndustryCategory",
+    "ResidentialCityName",
+    "CountryCodeNationality",
+    "MaritalStatus",
+    "CustomerBankingType",
+    "ClientType",
+    "CustomerOnboardingChannel",
+    "CertificationTypeDescription"
+  ],
+  "smoothing": 20.0,
+  "n_folds": 5,
+  "params": {
+    "objective": "regression",
+    "metric": "rmse",
+    "learning_rate": 0.015,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 30,
+    "feature_fraction": 0.9,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 5,
+    "lambda_l1": 0.1,
+    "lambda_l2": 0.1,
+    "verbose": -1,
+    "seed": 42
+  },
+  "fold_scores": [
+    {
+      "fold": 1,
+      "best_iter": 437,
+      "val_rmsle": 0.3905403748452634
+    },
+    {
+      "fold": 2,
+      "best_iter": 446,
+      "val_rmsle": 0.37741533058636606
+    },
+    {
+      "fold": 3,
+      "best_iter": 299,
+      "val_rmsle": 0.38794263959668496
+    },
+    {
+      "fold": 4,
+      "best_iter": 453,
+      "val_rmsle": 0.38986583173586153
+    },
+    {
+      "fold": 5,
+      "best_iter": 308,
+      "val_rmsle": 0.3585950361391194
+    }
+  ],
+  "fold_mean_val_rmsle": 0.3808718425806591,
+  "fold_std_val_rmsle": 0.0121043141723763,
+  "oof_rmsle": 0.3810641348806916,
+  "n_features": 407,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L6_lgbm_targetenc__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L6_lgbm_targetenc__log1p_zindi.csv"
+  }
+}
