@@ -1,0 +1,398 @@
+feature,gain,split
+txn_count_2m,91321.283375144,215
+txn_count_m01,43743.64618560672,263
+txn_count_1m,19962.89940018952,243
+txn_count_3m,12398.857667118311,169
+txn_count_6m,3745.181780576706,296
+type_transfers_payments_count_3m,3661.162649035454,146
+txn_count_12m,2541.61795642972,337
+type_transfers_payments_count_6m,676.2642423510551,119
+txn_count_cv_12m,601.899169370532,401
+CustomerBankingType_PRIMARY,563.4656828939915,64
+int_tenure_x_count3m,498.31891256570816,128
+days_since_first_txn,473.0507021546364,209
+age_capped,458.5944688618183,314
+int_entropy_x_count3m,386.465139567852,152
+txn_count_m10,382.0306717157364,186
+int_recency_ratio_1m_3m,369.38699355721474,337
+txn_count_m11,338.5887074172497,182
+txn_count_all,305.1276078373194,172
+txn_amount_mean_3m,298.9708701968193,111
+txn_amount_std_1m,297.03041982650757,125
+int_age_x_count3m,285.17007806897163,114
+days_since_last_txn,278.69239431619644,171
+bal_min_all,275.7961481511593,170
+txn_amount_median_all,271.62890124320984,218
+bal_last,269.61635752022266,236
+txn_abs_amount_m01,267.25092869997025,116
+txn_abs_amount_m05,266.38499484956264,149
+txn_count_m04,242.4604895412922,149
+int_freq_ratio_3m_12m,235.76020781695843,247
+txn_abs_amount_m04,228.56907133758068,165
+txn_type_entropy_all,225.7037791609764,204
+int_age_x_tenure,217.45024153590202,189
+txn_count_slope_6m,215.9211089760065,217
+txn_abs_amount_sum_12m,215.37459221482277,75
+type_transfers_payments_count_all,208.79421016573906,123
+txn_count_m05,191.05159457027912,116
+fin_last_nii,187.26602770388126,210
+txn_count_slope_12m,175.0204896479845,202
+int_bal_to_amount3m,171.56549973785877,137
+txn_count_slope_3m,169.05461630225182,193
+txn_abs_amount_sum_1m,169.05287219583988,125
+txn_amount_std_2m,166.4216672629118,90
+txn_amount_sum_2m,162.494395673275,91
+type_charges_fees_count_all,162.34536631405354,138
+txn_abs_amount_m02,157.76140549778938,120
+txn_count_m09,152.07955859601498,129
+fin_transactional_nir_mean,146.16002905368805,94
+txn_abs_amount_mean_all,146.0949031561613,119
+txn_amount_sum_1m,142.88923874497414,108
+txn_abs_amount_m10,142.18747755885124,116
+txn_abs_amount_m06,129.88973252475262,106
+txn_count_m03,129.44876310229301,99
+txn_count_m02,129.39648233354092,102
+income_log,127.64667534828186,137
+type_charges_fees_amount_all,126.06025996804237,119
+txn_amount_mean_2m,125.4385735988617,101
+type_charges_fees_count_6m,121.60682684183121,126
+type_interest_investments_amount_all,121.25188684463501,152
+bal_mean_all,120.66192701458931,90
+txn_amount_mean_all,115.72988007962704,116
+txn_amount_std_all,113.18246418237686,94
+txn_abs_amount_sum_6m,111.42489942908287,75
+bal_std_all,109.39059583842754,112
+fin_transactional_records,109.26354728639126,92
+txn_count_m12,107.95389077067375,105
+txn_amount_mean_1m,107.85548321902752,102
+txn_abs_amount_m03,107.14152392745018,104
+type_withdrawals_count_all,106.76337172091007,62
+txn_count_m08,106.63834235072136,88
+txn_amount_sum_12m,106.18518105149269,91
+txn_abs_amount_m08,105.84676544368267,95
+txn_abs_amount_sum_all,100.18387204408646,86
+txn_amount_std_3m,98.10947646200657,82
+txn_count_m06,94.84304654598236,80
+int_slope6m_x_count3m,94.67054517567158,103
+fin_transactional_nii_std,92.01252523064613,103
+type_account_maintenance_amount_all,91.98514434695244,35
+txn_amount_sum_3m,91.64273729920387,88
+txn_abs_amount_sum_2m,88.82507082819939,76
+txn_abs_amount_m09,88.80837644636631,92
+txn_abs_amount_m07,88.26406821608543,84
+txn_amount_std_6m,84.54377952218056,79
+type_reversals_adjustments_amount_all,84.20451495051384,103
+fin_transactional_nii_mean,84.00061842799187,78
+int_income_x_count3m,81.3907117843628,67
+txn_active_months_12m,80.60222142934799,24
+txn_abs_amount_max_all,76.85152424871922,81
+fin_transactional_nir_sum,76.80504631996155,92
+CertificationTypeDescription_Not Disclosed / Unknown,74.58044373989105,33
+txn_amount_sum_6m,74.29602245986462,87
+txn_abs_amount_sum_3m,72.36628438532352,66
+txn_amount_std_12m,69.01296317577362,58
+type_withdrawals_amount_all,67.24279829859734,67
+txn_amount_mean_12m,67.23989900946617,82
+txn_abs_amount_m12,66.47605621814728,85
+txn_amount_sum_all,66.30905160307884,67
+bal_max_all,66.20738233625889,46
+customer_tenure_months,64.21523773670197,20
+fin_transactional_nii_sum,60.7851527184248,61
+txn_abs_amount_m11,58.142279237508774,66
+txn_amount_mean_6m,57.96529211103916,67
+type_charges_fees_count_3m,54.939640894532204,70
+txn_count_m07,54.460107028484344,48
+int_lowincome_x_count3m,53.44388110935688,54
+type_withdrawals_count_6m,53.41170281171799,39
+type_interest_investments_count_all,52.53692910075188,71
+type_transfers_payments_amount_all,51.754878878593445,51
+type_interest_investments_count_6m,49.451844304800034,42
+fin_last_nir,48.62405078113079,60
+int_income_x_count12m,47.961946189403534,43
+int_income_x_amountmean,46.738308772444725,55
+int_lowincome_x_amount3m,45.71864579617977,51
+bal_range_all,41.45843484997749,53
+type_interest_investments_count_3m,37.90298366546631,34
+type_foreign_exchange_count_all,37.445649936795235,49
+type_unpaid___returned_items_count_6m,36.92415314912796,51
+type_unpaid___returned_items_count_all,36.149423971772194,48
+type_unpaid___returned_items_amount_all,35.48518222570419,47
+type_other___unclassified_count_all,30.94777624309063,41
+income_raw,26.762784093618393,27
+income_missing,26.720198780298233,18
+type_account_maintenance_count_all,26.402153685688972,13
+type_foreign_exchange_amount_all,25.233487129211426,42
+type_other___unclassified_amount_all,23.7809140086174,34
+type_teller_branch_transactions_count_all,22.444828003644943,28
+type_foreign_exchange_count_6m,22.247060015797615,38
+OccupationCategory_Not Economically Active,21.889494836330414,11
+IndustryCategory_Households / Individuals,21.616222977638245,13
+type_debit_orders_standing_orders_amount_all,20.224107041954994,36
+city_bucketed_MIDRAND,20.08606508374214,21
+type_teller_branch_transactions_count_6m,19.955379843711853,14
+type_unpaid___returned_items_count_3m,19.712466806173325,22
+Gender_F,17.953105121850967,19
+type_teller_branch_transactions_amount_all,17.250188022851944,27
+type_other___unclassified_count_3m,17.229107916355133,26
+fin_mortgages_nii_mean,17.157919019460678,23
+txn_active_months_6m,17.10325813293457,15
+type_debit_orders_standing_orders_count_3m,17.054908007383347,26
+fin_mortgages_nii_sum,14.932083904743195,19
+type_debit_orders_standing_orders_count_6m,14.710359036922455,19
+type_reversals_adjustments_count_all,14.697872996330261,20
+CustomerOnboardingChannel_FACE-TO-FACE,14.660586178302765,12
+fin_investments_records,13.679382085800171,20
+fin_mortgages_nii_std,12.826759979128838,25
+IncomeCategory_Upper-Middle Income,12.674413949251175,15
+type_deposits_amount_all,12.493978172540665,12
+type_debit_orders_standing_orders_count_all,12.04036396741867,23
+type_foreign_exchange_count_3m,12.036670997738838,17
+CertificationTypeDescription_Tertiary Education,11.985138088464737,16
+type_account_maintenance_count_3m,11.323749095201492,27
+CustomerBankingType_MISSING,11.18981009721756,7
+fin_distinct_accounts,10.672490015625954,18
+fin_investments_nii_std,9.668157026171684,12
+type_deposits_count_3m,9.511845842003822,12
+city_bucketed_OTHER,8.890997022390366,9
+txn_active_months_3m,8.796340018510818,12
+OccupationCategory_Management / Executive,8.060237020254135,6
+type_withdrawals_count_3m,8.00845718383789,8
+city_bucketed_JOHANNESBURG,7.992928922176361,9
+IndustryCategory_Transportation & Warehousing,7.986970007419586,10
+fin_mortgages_nir_sum,7.419073969125748,8
+type_card_transactions_count_all,7.370516002178192,8
+fin_mortgages_nir_mean,7.236034989356995,9
+IncomeCategory_Low Income,6.934238016605377,10
+type_reversals_adjustments_count_6m,6.820817947387695,11
+MaritalStatus_Not Married,6.8070248663425446,4
+ClientType_Individual – Minor,6.375082910060883,7
+fin_investments_nii_sum,6.205106019973755,6
+type_other___unclassified_count_6m,5.574101090431213,9
+IncomeCategory_Middle Income,5.2229719161987305,5
+type_account_maintenance_count_6m,5.203420996665955,8
+"IndustryCategory_Finance, Insurance & Real Estate",4.864863008260727,6
+Gender_M,4.801418989896774,9
+LowIncomeFlag_MISSING,4.718767017126083,12
+IndustryCategory_Public Administration,4.545769959688187,9
+birthdate_implausible,4.53783306479454,4
+MaritalStatus_Previously Married,4.497605979442596,8
+type_deposits_count_6m,4.283418923616409,8
+CertificationTypeDescription_Secondary Education,4.22175695002079,3
+fin_investments_nii_mean,4.093290001153946,8
+ContactPreference_Opted Out,3.676360934972763,6
+type_reversals_adjustments_count_3m,3.6002249866724014,4
+city_bucketed_NOT APPLICABLE,3.467589944601059,4
+city_bucketed_PHOENIX,3.4131779968738556,11
+ClientType_Individual – Adult,3.247812032699585,5
+IndustryCategory_Mining & Quarrying,2.9745500087738037,5
+type_teller_branch_transactions_count_3m,2.891651004552841,7
+IndustryCategory_Manufacturing,2.561185985803604,6
+OccupationCategory_Arts / Media / Sports,2.4181020259857178,6
+city_bucketed_MILNERTON,2.2943570017814636,5
+IncomeCategory_Not Disclosed / Unknown,2.2906920313835144,3
+ContactPreference_Opted In,2.268633008003235,5
+OccupationCategory_Primary Industries,2.1998030096292496,8
+OccupationCategory_Healthcare & Medical,2.1702179610729218,4
+CustomerBankingType_SECONDARY,2.1698200702667236,1
+MaritalStatus_Not Disclosed / Unknown,1.9798109978437424,3
+fin_mortgages_records,1.9781050384044647,3
+OccupationCategory_Other / Unclassified,1.9595829844474792,5
+int_mortgage_x_count3m,1.9432439804077148,5
+city_bucketed_RUSTENBURG,1.5927689969539642,4
+CountryCodeNationality_GB,1.4690040051937103,3
+type_deposits_count_all,1.2731329798698425,3
+city_bucketed_BENONI,1.103327989578247,3
+IncomeCategory_High Income,1.0910199880599976,2
+city_bucketed_CAPE TOWN,1.0226770043373108,3
+MaritalStatus_Married,0.9278020262718201,1
+OccupationCategory_Finance & Accounting,0.8510940074920654,2
+city_bucketed_FOUR WAYS,0.7238260209560394,2
+ContactPreference_No Response,0.7135990262031555,1
+city_bucketed_BLOEMFONTEIN,0.6971519887447357,2
+has_investments,0.6016600131988525,1
+ClientType_Foreign Individual,0.600275993347168,1
+CustomerOnboardingChannel_NON-FACE-TO-FACE,0.5158950090408325,1
+"IndustryCategory_Education, Health & Social Services",0.4788599908351898,1
+IndustryCategory_Construction,0.4748939871788025,1
+IndustryCategory_Other / Unclassified,0.4304499924182892,1
+city_bucketed_CENTURION,0.3986069858074188,1
+city_bucketed_BRYANSTON,0.3559289872646332,1
+IndustryCategory_Professional & Business Services,0.34940001368522644,1
+has_financials,0.3464890122413635,1
+city_bucketed_HALFWAY HOUSE,0.33443498611450195,1
+CountryCodeNationality_ZW,0.28769999742507935,1
+type_card_transactions_amount_all,0.2660669982433319,1
+city_bucketed_PLETTENBERG BAY,0.2606320083141327,1
+IndustryCategory_Wholesale Trade,0.2466219961643219,1
+IndustryCategory_Retail Trade,0.2393690049648285,1
+ClientType_Estate,0.0,0
+CustomerStatus_Former Customer,0.0,0
+CustomerStatus_Prospect,0.0,0
+OccupationCategory_Education & Academia,0.0,0
+OccupationCategory_Engineering & Technical,0.0,0
+OccupationCategory_Construction & Skilled Trades,0.0,0
+IndustryCategory_Not Disclosed / Unknown,0.0,0
+"IndustryCategory_Utilities (Electricity, Gas & Water)",0.0,0
+CustomerBankingType_MAIN BANK,0.0,0
+OccupationCategory_Not Disclosed / Unknown,0.0,0
+OccupationCategory_Legal & Judiciary,0.0,0
+CustomerOnboardingChannel_MISSING,0.0,0
+CustomerOnboardingChannel_F2F,0.0,0
+CountryCodeNationality_AL,0.0,0
+CustomerOnboardingChannel_NON F2F,0.0,0
+CountryCodeNationality_AR,0.0,0
+CountryCodeNationality_AT,0.0,0
+IncomeCategory_Very High Income,0.0,0
+debit_ratio_count_12m,0.0,0
+Gender_MISSING,0.0,0
+debit_ratio_amount_12m,0.0,0
+debit_ratio_count_all,0.0,0
+debit_ratio_amount_all,0.0,0
+IncomeCategory_Lower-Middle Income,0.0,0
+IncomeCategory_No Income,0.0,0
+CustomerStatus_Active Customer,0.0,0
+debit_ratio_amount_6m,0.0,0
+debit_ratio_count_3m,0.0,0
+OccupationCategory_Sales / Marketing,0.0,0
+"IndustryCategory_Agriculture, Forestry & Fishing",0.0,0
+IndustryCategory_Accommodation & Food Services,0.0,0
+OccupationCategory_Religious / Clergy,0.0,0
+OccupationCategory_Information Technology,0.0,0
+OccupationCategory_Transport & Logistics,0.0,0
+OccupationCategory_Public Sector & Protective Services,0.0,0
+OccupationCategory_Hospitality & Services,0.0,0
+IndustryCategory_Other Services,0.0,0
+IndustryCategory_Information & Communications,0.0,0
+debit_ratio_amount_3m,0.0,0
+type_card_transactions_count_6m,0.0,0
+type_card_transactions_count_3m,0.0,0
+int_debitratio_x_count3m,0.0,0
+debit_ratio_count_6m,0.0,0
+CountryCodeNationality_HR,0.0,0
+CountryCodeNationality_GR,0.0,0
+CountryCodeNationality_GH,0.0,0
+CountryCodeNationality_GG,0.0,0
+CountryCodeNationality_FR,0.0,0
+CountryCodeNationality_FI,0.0,0
+CountryCodeNationality_ES,0.0,0
+CountryCodeNationality_DZ,0.0,0
+CountryCodeNationality_CU,0.0,0
+CountryCodeNationality_DK,0.0,0
+CountryCodeNationality_DE,0.0,0
+CountryCodeNationality_CY,0.0,0
+CountryCodeNationality_CM,0.0,0
+CountryCodeNationality_CN,0.0,0
+CountryCodeNationality_CL,0.0,0
+CountryCodeNationality_CI,0.0,0
+CountryCodeNationality_BE,0.0,0
+CountryCodeNationality_CH,0.0,0
+CountryCodeNationality_CD,0.0,0
+CountryCodeNationality_CA,0.0,0
+CountryCodeNationality_BY,0.0,0
+CountryCodeNationality_BW,0.0,0
+CountryCodeNationality_BR,0.0,0
+CountryCodeNationality_BG,0.0,0
+CountryCodeNationality_AO,0.0,0
+CountryCodeNationality_AU,0.0,0
+CountryCodeNationality_MZ,0.0,0
+CountryCodeNationality_MW,0.0,0
+CountryCodeNationality_MU,0.0,0
+CountryCodeNationality_IE,0.0,0
+CountryCodeNationality_IN,0.0,0
+CountryCodeNationality_IL,0.0,0
+CountryCodeNationality_SZ,0.0,0
+CountryCodeNationality_SN,0.0,0
+CountryCodeNationality_SE,0.0,0
+CountryCodeNationality_SD,0.0,0
+CountryCodeNationality_RW,0.0,0
+CountryCodeNationality_RU,0.0,0
+CountryCodeNationality_PT,0.0,0
+CountryCodeNationality_PL,0.0,0
+CountryCodeNationality_NZ,0.0,0
+CountryCodeNationality_NO,0.0,0
+CountryCodeNationality_NL,0.0,0
+CountryCodeNationality_NG,0.0,0
+CountryCodeNationality_NA,0.0,0
+CountryCodeNationality_TW,0.0,0
+CountryCodeNationality_UA,0.0,0
+CountryCodeNationality_TZ,0.0,0
+CertificationTypeDescription_Postgraduate Education,0.0,0
+CertificationTypeDescription_Primary Education,0.0,0
+LowIncomeFlag_N,0.0,0
+CountryCodeNationality_IO,0.0,0
+CountryCodeNationality_IR,0.0,0
+CountryCodeNationality_IS,0.0,0
+CountryCodeNationality_IT,0.0,0
+CountryCodeNationality_JP,0.0,0
+CountryCodeNationality_KE,0.0,0
+CountryCodeNationality_KZ,0.0,0
+CountryCodeNationality_LB,0.0,0
+CountryCodeNationality_LS,0.0,0
+CountryCodeNationality_LT,0.0,0
+CountryCodeNationality_LU,0.0,0
+CountryCodeNationality_MISSING,0.0,0
+CountryCodeNationality_MK,0.0,0
+city_bucketed_HERMANUS,0.0,0
+city_bucketed_GEORGE,0.0,0
+city_bucketed_DURBAN NORTH,0.0,0
+city_bucketed_EDENVALE,0.0,0
+city_bucketed_DURBAN,0.0,0
+city_bucketed_ALBERTON,0.0,0
+city_bucketed_BELLVILLE,0.0,0
+CountryCodeNationality_UG,0.0,0
+CountryCodeNationality_ZM,0.0,0
+CountryCodeNationality_ZA,0.0,0
+CountryCodeNationality_VE,0.0,0
+CountryCodeNationality_US,0.0,0
+LowIncomeFlag_Y,0.0,0
+city_bucketed_MISSING,0.0,0
+city_bucketed_KRUGERSDORP,0.0,0
+city_bucketed_KEMPTON PARK,0.0,0
+city_bucketed_ROODEPOORT,0.0,0
+txn_count_credit_all,0.0,0
+txn_amount_credit_all,0.0,0
+txn_count_credit_1m,0.0,0
+txn_amount_credit_1m,0.0,0
+txn_count_credit_2m,0.0,0
+txn_amount_credit_2m,0.0,0
+txn_count_credit_3m,0.0,0
+city_bucketed_NELSPRUIT,0.0,0
+city_bucketed_MOUNT EDGECOMBE,0.0,0
+city_bucketed_PIETERMARITZBURG,0.0,0
+city_bucketed_PAARL,0.0,0
+city_bucketed_PINETOWN,0.0,0
+city_bucketed_PORT ELIZABETH,0.0,0
+city_bucketed_PRETORIA,0.0,0
+city_bucketed_RANDBURG,0.0,0
+debit_ratio_count_2m,0.0,0
+debit_ratio_amount_1m,0.0,0
+debit_ratio_count_1m,0.0,0
+txn_amount_credit_12m,0.0,0
+txn_count_credit_12m,0.0,0
+txn_amount_credit_6m,0.0,0
+txn_count_credit_6m,0.0,0
+txn_amount_credit_3m,0.0,0
+city_bucketed_UMHLANGA,0.0,0
+city_bucketed_UMHLANGA ROCKS,0.0,0
+city_bucketed_SANDTON,0.0,0
+debit_ratio_amount_2m,0.0,0
+city_bucketed_SOMERSET WEST,0.0,0
+city_bucketed_STELLENBOSCH,0.0,0
+city_bucketed_TONGAAT,0.0,0
+city_bucketed_SAXONWOLD,0.0,0
+txn_count_debit_2m,0.0,0
+txn_amount_debit_1m,0.0,0
+txn_count_debit_1m,0.0,0
+txn_amount_debit_all,0.0,0
+txn_count_debit_all,0.0,0
+has_transactional,0.0,0
+txn_amount_debit_3m,0.0,0
+txn_amount_debit_2m,0.0,0
+txn_amount_debit_12m,0.0,0
+txn_count_debit_12m,0.0,0
+txn_amount_debit_6m,0.0,0
+txn_count_debit_6m,0.0,0
+txn_count_debit_3m,0.0,0
+fin_investments_nir_mean,0.0,0
+fin_investments_nir_sum,0.0,0
+has_mortgages,0.0,0

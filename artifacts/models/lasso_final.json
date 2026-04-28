@@ -1,0 +1,14 @@
+{
+  "n_features_used": 100,
+  "n_nonzero_coef_final": 100,
+  "best_alpha": 1e-05,
+  "actual_train_rmsle_insample": 0.5701293705870275,
+  "heldout_20pct_val_rmsle": 0.5602839690893943,
+  "projected_public_lb": 0.5901293705870275,
+  "baseline_b2_public_lb": 0.5032,
+  "improvement_vs_b2": -0.08692937058702754,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L1_lasso_greedyfwd__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L1_lasso_greedyfwd__log1p_zindi.csv"
+  }
+}

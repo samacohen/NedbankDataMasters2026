@@ -1,0 +1,195 @@
+
+======================================================================
+Phase 4: Lasso + Greedy Forward Selection
+======================================================================
+  synth pruned: (11944, 364), real pruned: (11944, 364)
+  computing synthetic target (Aug-Oct 2015 counts)...
+  selection split: 6688 train / 1672 val customers (customer-level)
+
+  X_sel_train shape: (6688, 363), val shape: (1672, 363)
+  y_sel_train mean: 4.348, std: 1.289
+
+======================================================================
+Greedy forward selection
+======================================================================
+  alpha=0.001, max_features=100, patience=10
+   ↓ step   1: + txn_count_6m                         val_rmse_log1p=0.83041  best=0.83041  (0.2s, no_improve=0)
+   ↓ step   2: + CustomerBankingType_PRIMARY          val_rmse_log1p=0.72542  best=0.72542  (0.2s, no_improve=0)
+   ↓ step   3: + txn_active_months_3m                 val_rmse_log1p=0.69196  best=0.69196  (0.2s, no_improve=0)
+   ↓ step   4: + int_entropy_x_count3m                val_rmse_log1p=0.67168  best=0.67168  (0.2s, no_improve=0)
+   ↓ step   5: + txn_type_entropy_all                 val_rmse_log1p=0.65191  best=0.65191  (0.3s, no_improve=0)
+   ↓ step   6: + birthdate_implausible                val_rmse_log1p=0.63868  best=0.63868  (0.4s, no_improve=0)
+   ↓ step   7: + txn_amount_median_all                val_rmse_log1p=0.62904  best=0.62904  (0.4s, no_improve=0)
+   ↓ step   8: + int_slope6m_x_count3m                val_rmse_log1p=0.62220  best=0.62220  (0.4s, no_improve=0)
+   ↓ step   9: + txn_count_slope_3m                   val_rmse_log1p=0.61158  best=0.61158  (0.5s, no_improve=0)
+   ↓ step  10: + type_teller_branch_transactions_count_all  val_rmse_log1p=0.60582  best=0.60582  (0.5s, no_improve=0)
+   ↓ step  11: + IncomeCategory_Not Disclosed / Unknown  val_rmse_log1p=0.60204  best=0.60204  (0.6s, no_improve=0)
+   ↓ step  12: + type_interest_investments_count_3m   val_rmse_log1p=0.59872  best=0.59872  (0.6s, no_improve=0)
+   ↓ step  13: + int_freq_ratio_3m_12m                val_rmse_log1p=0.59694  best=0.59694  (0.6s, no_improve=0)
+   ↓ step  14: + txn_count_cv_12m                     val_rmse_log1p=0.58464  best=0.58464  (0.3s, no_improve=0)
+   ↓ step  15: + txn_active_months_12m                val_rmse_log1p=0.57993  best=0.57993  (0.7s, no_improve=0)
+   ↓ step  16: + txn_count_slope_12m                  val_rmse_log1p=0.57502  best=0.57502  (0.8s, no_improve=0)
+   ↓ step  17: + txn_abs_amount_mean_all              val_rmse_log1p=0.57340  best=0.57340  (0.8s, no_improve=0)
+   ↓ step  18: + bal_range_all                        val_rmse_log1p=0.56992  best=0.56992  (0.8s, no_improve=0)
+   ↓ step  19: + txn_amount_std_all                   val_rmse_log1p=0.56710  best=0.56710  (0.8s, no_improve=0)
+   ↓ step  20: + CountryCodeNationality_MISSING       val_rmse_log1p=0.56560  best=0.56560  (9.4s, no_improve=0)
+   ↓ step  21: + txn_amount_std_6m                    val_rmse_log1p=0.56425  best=0.56425  (-8.0s, no_improve=0)
+   ↓ step  22: + int_lowincome_x_count3m              val_rmse_log1p=0.56313  best=0.56313  (1.0s, no_improve=0)
+   ↓ step  23: + has_mortgages                        val_rmse_log1p=0.56211  best=0.56211  (1.1s, no_improve=0)
+   ↓ step  24: + int_mortgage_x_count3m               val_rmse_log1p=0.55728  best=0.55728  (1.1s, no_improve=0)
+   ↓ step  25: + LowIncomeFlag_N                      val_rmse_log1p=0.55636  best=0.55636  (9.6s, no_improve=0)
+   ↓ step  26: + int_age_x_count3m                    val_rmse_log1p=0.55563  best=0.55563  (-7.7s, no_improve=0)
+   ↓ step  27: + type_charges_fees_count_6m           val_rmse_log1p=0.55478  best=0.55478  (1.6s, no_improve=0)
+   ↓ step  28: + txn_count_m09                        val_rmse_log1p=0.55411  best=0.55411  (2.0s, no_improve=0)
+   ↓ step  29: + txn_amount_mean_all                  val_rmse_log1p=0.55362  best=0.55362  (2.0s, no_improve=0)
+   ↓ step  30: + LowIncomeFlag_MISSING                val_rmse_log1p=0.55313  best=0.55313  (2.9s, no_improve=0)
+   ↓ step  31: + has_investments                      val_rmse_log1p=0.55272  best=0.55272  (2.6s, no_improve=0)
+   ↓ step  32: + txn_abs_amount_m10                   val_rmse_log1p=0.55232  best=0.55232  (3.1s, no_improve=0)
+   ↓ step  33: + CountryCodeNationality_ZW            val_rmse_log1p=0.55191  best=0.55191  (2.6s, no_improve=0)
+   ↓ step  34: + bal_last                             val_rmse_log1p=0.55154  best=0.55154  (2.8s, no_improve=0)
+   ↓ step  35: + txn_abs_amount_sum_1m                val_rmse_log1p=0.55113  best=0.55113  (3.3s, no_improve=0)
+   ↓ step  36: + txn_abs_amount_sum_all               val_rmse_log1p=0.55051  best=0.55051  (2.9s, no_improve=0)
+   ↓ step  37: + txn_amount_std_1m                    val_rmse_log1p=0.54957  best=0.54957  (3.3s, no_improve=0)
+   ↓ step  38: + fin_transactional_nir_sum            val_rmse_log1p=0.54914  best=0.54914  (3.0s, no_improve=0)
+   ↓ step  39: + txn_active_months_6m                 val_rmse_log1p=0.54878  best=0.54878  (3.0s, no_improve=0)
+   ↓ step  40: + CustomerBankingType_MAIN BANK        val_rmse_log1p=0.54844  best=0.54844  (13.0s, no_improve=0)
+   ↓ step  41: + city_bucketed_MOUNT EDGECOMBE        val_rmse_log1p=0.54817  best=0.54817  (-4.1s, no_improve=0)
+   ↓ step  42: + fin_investments_nii_sum              val_rmse_log1p=0.54792  best=0.54792  (4.5s, no_improve=0)
+   ↓ step  43: + has_transactional                    val_rmse_log1p=0.54772  best=0.54772  (4.5s, no_improve=0)
+   ↓ step  44: + has_financials                       val_rmse_log1p=0.54720  best=0.54720  (4.6s, no_improve=0)
+   ↓ step  45: + bal_std_all                          val_rmse_log1p=0.54698  best=0.54698  (4.7s, no_improve=0)
+   ↓ step  46: + city_bucketed_DURBAN                 val_rmse_log1p=0.54678  best=0.54678  (4.8s, no_improve=0)
+   ↓ step  47: + type_foreign_exchange_count_6m       val_rmse_log1p=0.54656  best=0.54656  (4.9s, no_improve=0)
+   ↓ step  48: + type_withdrawals_count_all           val_rmse_log1p=0.54632  best=0.54632  (5.0s, no_improve=0)
+   ↓ step  49: + income_log                           val_rmse_log1p=0.54612  best=0.54612  (5.4s, no_improve=0)
+   ↓ step  50: + fin_mortgages_nii_std                val_rmse_log1p=0.54591  best=0.54591  (5.4s, no_improve=0)
+   ↓ step  51: + fin_last_nir                         val_rmse_log1p=0.54574  best=0.54574  (5.7s, no_improve=0)
+   ↓ step  52: + CertificationTypeDescription_Tertiary Education  val_rmse_log1p=0.54558  best=0.54558  (5.7s, no_improve=0)
+   ↓ step  53: + age_capped                           val_rmse_log1p=0.54540  best=0.54540  (5.3s, no_improve=0)
+   ↓ step  54: + city_bucketed_HERMANUS               val_rmse_log1p=0.54526  best=0.54526  (7.3s, no_improve=0)
+   ↓ step  55: + CountryCodeNationality_CM            val_rmse_log1p=0.54511  best=0.54511  (7.6s, no_improve=0)
+   ↓ step  56: + ContactPreference_Opted In           val_rmse_log1p=0.54498  best=0.54498  (7.0s, no_improve=0)
+   ↓ step  57: + type_charges_fees_count_all          val_rmse_log1p=0.54484  best=0.54484  (7.8s, no_improve=0)
+   ↓ step  58: + type_card_transactions_amount_all    val_rmse_log1p=0.54470  best=0.54470  (7.6s, no_improve=0)
+   ↓ step  59: + city_bucketed_DURBAN NORTH           val_rmse_log1p=0.54457  best=0.54457  (7.6s, no_improve=0)
+   ↓ step  60: + city_bucketed_OTHER                  val_rmse_log1p=0.54442  best=0.54442  (8.2s, no_improve=0)
+   ↓ step  61: + IndustryCategory_Education, Health & Social Services  val_rmse_log1p=0.54429  best=0.54429  (7.9s, no_improve=0)
+   ↓ step  62: + city_bucketed_STELLENBOSCH           val_rmse_log1p=0.54417  best=0.54417  (8.6s, no_improve=0)
+   ↓ step  63: + bal_mean_all                         val_rmse_log1p=0.54407  best=0.54407  (8.2s, no_improve=0)
+   ↓ step  64: + city_bucketed_ROODEPOORT             val_rmse_log1p=0.54400  best=0.54400  (8.5s, no_improve=0)
+   ↓ step  65: + IndustryCategory_Retail Trade        val_rmse_log1p=0.54392  best=0.54392  (8.6s, no_improve=0)
+   ↓ step  66: + days_since_last_txn                  val_rmse_log1p=0.54385  best=0.54385  (9.1s, no_improve=0)
+   ↓ step  67: + int_bal_to_amount3m                  val_rmse_log1p=0.54375  best=0.54375  (9.5s, no_improve=0)
+   ↓ step  68: + ContactPreference_No Response        val_rmse_log1p=0.54369  best=0.54369  (9.6s, no_improve=0)
+   ↓ step  69: + txn_amount_sum_all                   val_rmse_log1p=0.54362  best=0.54362  (17.6s, no_improve=0)
+   ↓ step  70: + txn_amount_sum_1m                    val_rmse_log1p=0.54353  best=0.54353  (23.1s, no_improve=0)
+   ↓ step  71: + txn_amount_mean_6m                   val_rmse_log1p=0.54341  best=0.54341  (4.6s, no_improve=0)
+   ↓ step  72: + txn_abs_amount_sum_3m                val_rmse_log1p=0.54333  best=0.54333  (12.9s, no_improve=0)
+   ↓ step  73: + IndustryCategory_Agriculture, Forestry & Fishing  val_rmse_log1p=0.54326  best=0.54326  (14.6s, no_improve=0)
+   ↓ step  74: + CountryCodeNationality_FR            val_rmse_log1p=0.54320  best=0.54320  (15.3s, no_improve=0)
+   ↓ step  75: + IncomeCategory_High Income           val_rmse_log1p=0.54314  best=0.54314  (15.9s, no_improve=0)
+   ↓ step  76: + city_bucketed_BENONI                 val_rmse_log1p=0.54308  best=0.54308  (16.1s, no_improve=0)
+   ↓ step  77: + CountryCodeNationality_IN            val_rmse_log1p=0.54303  best=0.54303  (17.2s, no_improve=0)
+   ↓ step  78: + IndustryCategory_Mining & Quarrying  val_rmse_log1p=0.54298  best=0.54298  (16.4s, no_improve=0)
+   ↓ step  79: + CountryCodeNationality_MW            val_rmse_log1p=0.54293  best=0.54293  (17.6s, no_improve=0)
+   ↓ step  80: + type_debit_orders_standing_orders_amount_all  val_rmse_log1p=0.54288  best=0.54288  (17.3s, no_improve=0)
+   ↓ step  81: + city_bucketed_SAXONWOLD              val_rmse_log1p=0.54284  best=0.54284  (18.8s, no_improve=0)
+   ↓ step  82: + city_bucketed_ALBERTON               val_rmse_log1p=0.54280  best=0.54280  (17.1s, no_improve=0)
+   ↓ step  83: + IndustryCategory_Transportation & Warehousing  val_rmse_log1p=0.54277  best=0.54277  (17.5s, no_improve=0)
+   ↓ step  84: + city_bucketed_PIETERMARITZBURG       val_rmse_log1p=0.54273  best=0.54273  (18.3s, no_improve=0)
+   ↓ step  85: + CountryCodeNationality_NA            val_rmse_log1p=0.54269  best=0.54269  (17.2s, no_improve=0)
+   ↓ step  86: + CountryCodeNationality_BE            val_rmse_log1p=0.54265  best=0.54265  (17.2s, no_improve=0)
+   ↓ step  87: + CountryCodeNationality_RU            val_rmse_log1p=0.54261  best=0.54261  (17.3s, no_improve=0)
+   ↓ step  88: + IndustryCategory_Accommodation & Food Services  val_rmse_log1p=0.54258  best=0.54258  (16.9s, no_improve=0)
+   ↓ step  89: + CountryCodeNationality_IL            val_rmse_log1p=0.54255  best=0.54255  (17.4s, no_improve=0)
+   ↓ step  90: + CountryCodeNationality_AU            val_rmse_log1p=0.54252  best=0.54252  (16.6s, no_improve=0)
+   ↓ step  91: + CertificationTypeDescription_Postgraduate Education  val_rmse_log1p=0.54249  best=0.54249  (27.7s, no_improve=0)
+   ↓ step  92: + CountryCodeNationality_NL            val_rmse_log1p=0.54246  best=0.54246  (7.8s, no_improve=0)
+   ↓ step  93: + ClientType_Individual – Adult        val_rmse_log1p=0.54243  best=0.54243  (17.5s, no_improve=0)
+   ↓ step  94: + txn_amount_std_12m                   val_rmse_log1p=0.54240  best=0.54240  (16.8s, no_improve=0)
+   ↓ step  95: + city_bucketed_MISSING                val_rmse_log1p=0.54238  best=0.54238  (18.2s, no_improve=0)
+   ↓ step  96: + city_bucketed_MILNERTON              val_rmse_log1p=0.54236  best=0.54236  (17.3s, no_improve=0)
+   ↓ step  97: + fin_investments_nir_mean             val_rmse_log1p=0.54234  best=0.54234  (17.6s, no_improve=0)
+   ↓ step  98: + CountryCodeNationality_AT            val_rmse_log1p=0.54232  best=0.54232  (17.1s, no_improve=0)
+   ↓ step  99: + city_bucketed_GEORGE                 val_rmse_log1p=0.54229  best=0.54229  (17.6s, no_improve=0)
+   ↓ step 100: + city_bucketed_CENTURION              val_rmse_log1p=0.54227  best=0.54227  (26.0s, no_improve=0)
+  greedy forward done: selected 100 features in 789.9s
+
+  best step: 100 features → val_rmse_log1p=0.54227
+  best step features: top 15:
+    step   1: txn_count_6m                              val=0.83041
+    step   2: CustomerBankingType_PRIMARY               val=0.72542
+    step   3: txn_active_months_3m                      val=0.69196
+    step   4: int_entropy_x_count3m                     val=0.67168
+    step   5: txn_type_entropy_all                      val=0.65191
+    step   6: birthdate_implausible                     val=0.63868
+    step   7: txn_amount_median_all                     val=0.62904
+    step   8: int_slope6m_x_count3m                     val=0.62220
+    step   9: txn_count_slope_3m                        val=0.61158
+    step  10: type_teller_branch_transactions_count_all  val=0.60582
+    step  11: IncomeCategory_Not Disclosed / Unknown    val=0.60204
+    step  12: type_interest_investments_count_3m        val=0.59872
+    step  13: int_freq_ratio_3m_12m                     val=0.59694
+    step  14: txn_count_cv_12m                          val=0.58464
+    step  15: txn_active_months_12m                     val=0.57993
+  → using top 100 features (lowest val rmse)
+
+======================================================================
+Alpha tuning on selected feature set
+======================================================================
+  alpha=0.000010  train=0.56127  val=0.53988  nonzero=100/100
+  alpha=0.000017  train=0.56127  val=0.53989  nonzero=99/100
+  alpha=0.000029  train=0.56128  val=0.53992  nonzero=99/100
+  alpha=0.000049  train=0.56128  val=0.53996  nonzero=99/100
+  alpha=0.000083  train=0.56128  val=0.54002  nonzero=100/100
+  alpha=0.000140  train=0.56128  val=0.54014  nonzero=100/100
+  alpha=0.000237  train=0.56130  val=0.54035  nonzero=100/100
+  alpha=0.000402  train=0.56135  val=0.54072  nonzero=100/100
+  alpha=0.000681  train=0.56150  val=0.54140  nonzero=99/100
+  alpha=0.001155  train=0.56189  val=0.54272  nonzero=98/100
+  alpha=0.001957  train=0.56278  val=0.54517  nonzero=96/100
+  alpha=0.003318  train=0.56444  val=0.54878  nonzero=78/100
+  alpha=0.005623  train=0.56746  val=0.55387  nonzero=67/100
+  alpha=0.009532  train=0.57215  val=0.56084  nonzero=49/100
+  alpha=0.016156  train=0.58075  val=0.57297  nonzero=32/100
+  alpha=0.027384  train=0.59495  val=0.59270  nonzero=23/100
+  alpha=0.046416  train=0.61928  val=0.62353  nonzero=17/100
+  alpha=0.078674  train=0.64993  val=0.65698  nonzero=12/100
+  alpha=0.133352  train=0.67892  val=0.68495  nonzero=9/100
+  alpha=0.226030  train=0.73670  val=0.73939  nonzero=6/100
+  alpha=0.383119  train=0.84849  val=0.84400  nonzero=3/100
+  alpha=0.649382  train=1.03338  val=1.02767  nonzero=2/100
+  alpha=1.100694  train=1.28864  val=1.28911  nonzero=0/100
+  alpha=1.865664  train=1.28864  val=1.28911  nonzero=0/100
+  alpha=3.162278  train=1.28864  val=1.28911  nonzero=0/100
+
+  best alpha: 0.000010  val_rmse_log1p=0.53988
+
+======================================================================
+Refit on REAL period (real features × actual train target)
+======================================================================
+  final model: 100/100 non-zero coefficients
+  ACTUAL TRAIN RMSLE (in-sample, LB proxy): 0.57013
+  baseline B2 actual train RMSLE was 0.4826 — improvement = -0.0875
+  baseline B2 public LB was 0.5032 — projected LB ≈ 0.5901
+  HELD-OUT 20% val RMSLE (real period, customers not seen in selection): 0.56028
+
+======================================================================
+Generate test predictions and submission
+======================================================================
+  test pred stats: min=0.60 max=2439285.44 mean=1312.15 median=82.38
+  ✓ L1_lasso_greedyfwd: wrote L1_lasso_greedyfwd__raw_local.csv + L1_lasso_greedyfwd__log1p_zindi.csv
+    pred stats: min=0.60 max=2439285.44 mean=1312.15 median=82.38
+
+======================================================================
+Phase 4 summary
+======================================================================
+  selected features      : 100
+  best alpha             : 0.000010
+  selection val RMSLE    : 0.54227
+  actual train RMSLE     : 0.57013
+  held-out 20% val RMSLE : 0.56028
+  projected public LB    : ~0.5901
+  ↑ vs B2 (0.5032 LB)    : -0.0869
+
+  Sam: upload artifacts/submissions/L1_lasso_greedyfwd__log1p_zindi.csv

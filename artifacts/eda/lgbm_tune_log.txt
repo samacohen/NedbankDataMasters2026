@@ -1,0 +1,13 @@
+
+======================================================================
+Phase 4c — LightGBM hyperparam sweep + multi-seed averaging
+======================================================================
+
+======================================================================
+Stage A — hyperparameter sweep (held-out 20% val)
+======================================================================
+  baseline_v1                     best_iter=  231  val_rmsle=0.38893
+  smaller_trees                   best_iter=  217  val_rmsle=0.38404
+  smaller_trees_more_l2           best_iter=  215  val_rmsle=0.38519
+  slow_lr_smaller                 best_iter=  422  val_rmsle=0.38342
+  very_regularized                best_iter=  384  val_rmsle=0.38382

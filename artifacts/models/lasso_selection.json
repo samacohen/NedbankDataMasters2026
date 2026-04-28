@@ -1,0 +1,817 @@
+{
+  "n_features_selected": 100,
+  "selected_features_in_order": [
+    "txn_count_6m",
+    "CustomerBankingType_PRIMARY",
+    "txn_active_months_3m",
+    "int_entropy_x_count3m",
+    "txn_type_entropy_all",
+    "birthdate_implausible",
+    "txn_amount_median_all",
+    "int_slope6m_x_count3m",
+    "txn_count_slope_3m",
+    "type_teller_branch_transactions_count_all",
+    "IncomeCategory_Not Disclosed / Unknown",
+    "type_interest_investments_count_3m",
+    "int_freq_ratio_3m_12m",
+    "txn_count_cv_12m",
+    "txn_active_months_12m",
+    "txn_count_slope_12m",
+    "txn_abs_amount_mean_all",
+    "bal_range_all",
+    "txn_amount_std_all",
+    "CountryCodeNationality_MISSING",
+    "txn_amount_std_6m",
+    "int_lowincome_x_count3m",
+    "has_mortgages",
+    "int_mortgage_x_count3m",
+    "LowIncomeFlag_N",
+    "int_age_x_count3m",
+    "type_charges_fees_count_6m",
+    "txn_count_m09",
+    "txn_amount_mean_all",
+    "LowIncomeFlag_MISSING",
+    "has_investments",
+    "txn_abs_amount_m10",
+    "CountryCodeNationality_ZW",
+    "bal_last",
+    "txn_abs_amount_sum_1m",
+    "txn_abs_amount_sum_all",
+    "txn_amount_std_1m",
+    "fin_transactional_nir_sum",
+    "txn_active_months_6m",
+    "CustomerBankingType_MAIN BANK",
+    "city_bucketed_MOUNT EDGECOMBE",
+    "fin_investments_nii_sum",
+    "has_transactional",
+    "has_financials",
+    "bal_std_all",
+    "city_bucketed_DURBAN",
+    "type_foreign_exchange_count_6m",
+    "type_withdrawals_count_all",
+    "income_log",
+    "fin_mortgages_nii_std",
+    "fin_last_nir",
+    "CertificationTypeDescription_Tertiary Education",
+    "age_capped",
+    "city_bucketed_HERMANUS",
+    "CountryCodeNationality_CM",
+    "ContactPreference_Opted In",
+    "type_charges_fees_count_all",
+    "type_card_transactions_amount_all",
+    "city_bucketed_DURBAN NORTH",
+    "city_bucketed_OTHER",
+    "IndustryCategory_Education, Health & Social Services",
+    "city_bucketed_STELLENBOSCH",
+    "bal_mean_all",
+    "city_bucketed_ROODEPOORT",
+    "IndustryCategory_Retail Trade",
+    "days_since_last_txn",
+    "int_bal_to_amount3m",
+    "ContactPreference_No Response",
+    "txn_amount_sum_all",
+    "txn_amount_sum_1m",
+    "txn_amount_mean_6m",
+    "txn_abs_amount_sum_3m",
+    "IndustryCategory_Agriculture, Forestry & Fishing",
+    "CountryCodeNationality_FR",
+    "IncomeCategory_High Income",
+    "city_bucketed_BENONI",
+    "CountryCodeNationality_IN",
+    "IndustryCategory_Mining & Quarrying",
+    "CountryCodeNationality_MW",
+    "type_debit_orders_standing_orders_amount_all",
+    "city_bucketed_SAXONWOLD",
+    "city_bucketed_ALBERTON",
+    "IndustryCategory_Transportation & Warehousing",
+    "city_bucketed_PIETERMARITZBURG",
+    "CountryCodeNationality_NA",
+    "CountryCodeNationality_BE",
+    "CountryCodeNationality_RU",
+    "IndustryCategory_Accommodation & Food Services",
+    "CountryCodeNationality_IL",
+    "CountryCodeNationality_AU",
+    "CertificationTypeDescription_Postgraduate Education",
+    "CountryCodeNationality_NL",
+    "ClientType_Individual \u2013 Adult",
+    "txn_amount_std_12m",
+    "city_bucketed_MISSING",
+    "city_bucketed_MILNERTON",
+    "fin_investments_nir_mean",
+    "CountryCodeNationality_AT",
+    "city_bucketed_GEORGE",
+    "city_bucketed_CENTURION"
+  ],
+  "selection_history": [
+    {
+      "step": 1,
+      "feature_index": 19,
+      "feature_name": "txn_count_6m",
+      "val_rmse_log1p": 0.8304149624199787,
+      "is_improvement": true
+    },
+    {
+      "step": 2,
+      "feature_index": 200,
+      "feature_name": "CustomerBankingType_PRIMARY",
+      "val_rmse_log1p": 0.7254189981878316,
+      "is_improvement": true
+    },
+    {
+      "step": 3,
+      "feature_index": 86,
+      "feature_name": "txn_active_months_3m",
+      "val_rmse_log1p": 0.6919593622276454,
+      "is_improvement": true
+    },
+    {
+      "step": 4,
+      "feature_index": 358,
+      "feature_name": "int_entropy_x_count3m",
+      "val_rmse_log1p": 0.6716789599764241,
+      "is_improvement": true
+    },
+    {
+      "step": 5,
+      "feature_index": 135,
+      "feature_name": "txn_type_entropy_all",
+      "val_rmse_log1p": 0.6519087248449873,
+      "is_improvement": true
+    },
+    {
+      "step": 6,
+      "feature_index": 137,
+      "feature_name": "birthdate_implausible",
+      "val_rmse_log1p": 0.6386767062427964,
+      "is_improvement": true
+    },
+    {
+      "step": 7,
+      "feature_index": 4,
+      "feature_name": "txn_amount_median_all",
+      "val_rmse_log1p": 0.6290371247634995,
+      "is_improvement": true
+    },
+    {
+      "step": 8,
+      "feature_index": 357,
+      "feature_name": "int_slope6m_x_count3m",
+      "val_rmse_log1p": 0.622200825603363,
+      "is_improvement": true
+    },
+    {
+      "step": 9,
+      "feature_index": 80,
+      "feature_name": "txn_count_slope_3m",
+      "val_rmse_log1p": 0.611582002022011,
+      "is_improvement": true
+    },
+    {
+      "step": 10,
+      "feature_index": 125,
+      "feature_name": "type_teller_branch_transactions_count_all",
+      "val_rmse_log1p": 0.6058185008915321,
+      "is_improvement": true
+    },
+    {
+      "step": 11,
+      "feature_index": 148,
+      "feature_name": "IncomeCategory_Not Disclosed / Unknown",
+      "val_rmse_log1p": 0.6020437253665871,
+      "is_improvement": true
+    },
+    {
+      "step": 12,
+      "feature_index": 116,
+      "feature_name": "type_interest_investments_count_3m",
+      "val_rmse_log1p": 0.5987197281092332,
+      "is_improvement": true
+    },
+    {
+      "step": 13,
+      "feature_index": 362,
+      "feature_name": "int_freq_ratio_3m_12m",
+      "val_rmse_log1p": 0.5969436140910794,
+      "is_improvement": true
+    },
+    {
+      "step": 14,
+      "feature_index": 83,
+      "feature_name": "txn_count_cv_12m",
+      "val_rmse_log1p": 0.5846424339212944,
+      "is_improvement": true
+    },
+    {
+      "step": 15,
+      "feature_index": 84,
+      "feature_name": "txn_active_months_12m",
+      "val_rmse_log1p": 0.5799347143544589,
+      "is_improvement": true
+    },
+    {
+      "step": 16,
+      "feature_index": 82,
+      "feature_name": "txn_count_slope_12m",
+      "val_rmse_log1p": 0.5750209766922635,
+      "is_improvement": true
+    },
+    {
+      "step": 17,
+      "feature_index": 6,
+      "feature_name": "txn_abs_amount_mean_all",
+      "val_rmse_log1p": 0.5733998304498523,
+      "is_improvement": true
+    },
+    {
+      "step": 18,
+      "feature_index": 93,
+      "feature_name": "bal_range_all",
+      "val_rmse_log1p": 0.5699165894734045,
+      "is_improvement": true
+    },
+    {
+      "step": 19,
+      "feature_index": 3,
+      "feature_name": "txn_amount_std_all",
+      "val_rmse_log1p": 0.567096937807673,
+      "is_improvement": true
+    },
+    {
+      "step": 20,
+      "feature_index": 250,
+      "feature_name": "CountryCodeNationality_MISSING",
+      "val_rmse_log1p": 0.5655953987699242,
+      "is_improvement": true
+    },
+    {
+      "step": 21,
+      "feature_index": 22,
+      "feature_name": "txn_amount_std_6m",
+      "val_rmse_log1p": 0.5642459358814809,
+      "is_improvement": true
+    },
+    {
+      "step": 22,
+      "feature_index": 353,
+      "feature_name": "int_lowincome_x_count3m",
+      "val_rmse_log1p": 0.5631259092077671,
+      "is_improvement": true
+    },
+    {
+      "step": 23,
+      "feature_index": 342,
+      "feature_name": "has_mortgages",
+      "val_rmse_log1p": 0.5621142867814322,
+      "is_improvement": true
+    },
+    {
+      "step": 24,
+      "feature_index": 352,
+      "feature_name": "int_mortgage_x_count3m",
+      "val_rmse_log1p": 0.5572754143158336,
+      "is_improvement": true
+    },
+    {
+      "step": 25,
+      "feature_index": 278,
+      "feature_name": "LowIncomeFlag_N",
+      "val_rmse_log1p": 0.5563620963329557,
+      "is_improvement": true
+    },
+    {
+      "step": 26,
+      "feature_index": 351,
+      "feature_name": "int_age_x_count3m",
+      "val_rmse_log1p": 0.5556297042974562,
+      "is_improvement": true
+    },
+    {
+      "step": 27,
+      "feature_index": 103,
+      "feature_name": "type_charges_fees_count_6m",
+      "val_rmse_log1p": 0.5547780902851094,
+      "is_improvement": true
+    },
+    {
+      "step": 28,
+      "feature_index": 65,
+      "feature_name": "txn_count_m09",
+      "val_rmse_log1p": 0.5541122019259233,
+      "is_improvement": true
+    },
+    {
+      "step": 29,
+      "feature_index": 2,
+      "feature_name": "txn_amount_mean_all",
+      "val_rmse_log1p": 0.5536209171753382,
+      "is_improvement": true
+    },
+    {
+      "step": 30,
+      "feature_index": 277,
+      "feature_name": "LowIncomeFlag_MISSING",
+      "val_rmse_log1p": 0.5531311108462706,
+      "is_improvement": true
+    },
+    {
+      "step": 31,
+      "feature_index": 336,
+      "feature_name": "has_investments",
+      "val_rmse_log1p": 0.5527232756806348,
+      "is_improvement": true
+    },
+    {
+      "step": 32,
+      "feature_index": 77,
+      "feature_name": "txn_abs_amount_m10",
+      "val_rmse_log1p": 0.552315984647242,
+      "is_improvement": true
+    },
+    {
+      "step": 33,
+      "feature_index": 276,
+      "feature_name": "CountryCodeNationality_ZW",
+      "val_rmse_log1p": 0.5519092106569747,
+      "is_improvement": true
+    },
+    {
+      "step": 34,
+      "feature_index": 92,
+      "feature_name": "bal_last",
+      "val_rmse_log1p": 0.5515377335498557,
+      "is_improvement": true
+    },
+    {
+      "step": 35,
+      "feature_index": 11,
+      "feature_name": "txn_abs_amount_sum_1m",
+      "val_rmse_log1p": 0.5511297317388558,
+      "is_improvement": true
+    },
+    {
+      "step": 36,
+      "feature_index": 5,
+      "feature_name": "txn_abs_amount_sum_all",
+      "val_rmse_log1p": 0.55050769669936,
+      "is_improvement": true
+    },
+    {
+      "step": 37,
+      "feature_index": 10,
+      "feature_name": "txn_amount_std_1m",
+      "val_rmse_log1p": 0.5495697126422769,
+      "is_improvement": true
+    },
+    {
+      "step": 38,
+      "feature_index": 334,
+      "feature_name": "fin_transactional_nir_sum",
+      "val_rmse_log1p": 0.5491425483019311,
+      "is_improvement": true
+    },
+    {
+      "step": 39,
+      "feature_index": 85,
+      "feature_name": "txn_active_months_6m",
+      "val_rmse_log1p": 0.5487777188243733,
+      "is_improvement": true
+    },
+    {
+      "step": 40,
+      "feature_index": 198,
+      "feature_name": "CustomerBankingType_MAIN BANK",
+      "val_rmse_log1p": 0.5484404741151214,
+      "is_improvement": true
+    },
+    {
+      "step": 41,
+      "feature_index": 307,
+      "feature_name": "city_bucketed_MOUNT EDGECOMBE",
+      "val_rmse_log1p": 0.5481682316373392,
+      "is_improvement": true
+    },
+    {
+      "step": 42,
+      "feature_index": 338,
+      "feature_name": "fin_investments_nii_sum",
+      "val_rmse_log1p": 0.5479166017737297,
+      "is_improvement": true
+    },
+    {
+      "step": 43,
+      "feature_index": 329,
+      "feature_name": "has_transactional",
+      "val_rmse_log1p": 0.5477167641398201,
+      "is_improvement": true
+    },
+    {
+      "step": 44,
+      "feature_index": 328,
+      "feature_name": "has_financials",
+      "val_rmse_log1p": 0.5471993530974755,
+      "is_improvement": true
+    },
+    {
+      "step": 45,
+      "feature_index": 90,
+      "feature_name": "bal_std_all",
+      "val_rmse_log1p": 0.5469821401592124,
+      "is_improvement": true
+    },
+    {
+      "step": 46,
+      "feature_index": 294,
+      "feature_name": "city_bucketed_DURBAN",
+      "val_rmse_log1p": 0.5467777488037169,
+      "is_improvement": true
+    },
+    {
+      "step": 47,
+      "feature_index": 113,
+      "feature_name": "type_foreign_exchange_count_6m",
+      "val_rmse_log1p": 0.5465614357806337,
+      "is_improvement": true
+    },
+    {
+      "step": 48,
+      "feature_index": 132,
+      "feature_name": "type_withdrawals_count_all",
+      "val_rmse_log1p": 0.5463232244749989,
+      "is_improvement": true
+    },
+    {
+      "step": 49,
+      "feature_index": 138,
+      "feature_name": "income_log",
+      "val_rmse_log1p": 0.5461161732666077,
+      "is_improvement": true
+    },
+    {
+      "step": 50,
+      "feature_index": 344,
+      "feature_name": "fin_mortgages_nii_std",
+      "val_rmse_log1p": 0.5459146608412894,
+      "is_improvement": true
+    },
+    {
+      "step": 51,
+      "feature_index": 349,
+      "feature_name": "fin_last_nir",
+      "val_rmse_log1p": 0.5457423259169665,
+      "is_improvement": true
+    },
+    {
+      "step": 52,
+      "feature_index": 283,
+      "feature_name": "CertificationTypeDescription_Tertiary Education",
+      "val_rmse_log1p": 0.5455766097886993,
+      "is_improvement": true
+    },
+    {
+      "step": 53,
+      "feature_index": 136,
+      "feature_name": "age_capped",
+      "val_rmse_log1p": 0.5454030063275281,
+      "is_improvement": true
+    },
+    {
+      "step": 54,
+      "feature_index": 300,
+      "feature_name": "city_bucketed_HERMANUS",
+      "val_rmse_log1p": 0.5452576989749183,
+      "is_improvement": true
+    },
+    {
+      "step": 55,
+      "feature_index": 221,
+      "feature_name": "CountryCodeNationality_CM",
+      "val_rmse_log1p": 0.5451141679771127,
+      "is_improvement": true
+    },
+    {
+      "step": 56,
+      "feature_index": 285,
+      "feature_name": "ContactPreference_Opted In",
+      "val_rmse_log1p": 0.5449773564988166,
+      "is_improvement": true
+    },
+    {
+      "step": 57,
+      "feature_index": 101,
+      "feature_name": "type_charges_fees_count_all",
+      "val_rmse_log1p": 0.5448442297684025,
+      "is_improvement": true
+    },
+    {
+      "step": 58,
+      "feature_index": 99,
+      "feature_name": "type_card_transactions_amount_all",
+      "val_rmse_log1p": 0.5447038134909471,
+      "is_improvement": true
+    },
+    {
+      "step": 59,
+      "feature_index": 295,
+      "feature_name": "city_bucketed_DURBAN NORTH",
+      "val_rmse_log1p": 0.5445693140112565,
+      "is_improvement": true
+    },
+    {
+      "step": 60,
+      "feature_index": 310,
+      "feature_name": "city_bucketed_OTHER",
+      "val_rmse_log1p": 0.544421110381002,
+      "is_improvement": true
+    },
+    {
+      "step": 61,
+      "feature_index": 183,
+      "feature_name": "IndustryCategory_Education, Health & Social Services",
+      "val_rmse_log1p": 0.5442933556403851,
+      "is_improvement": true
+    },
+    {
+      "step": 62,
+      "feature_index": 324,
+      "feature_name": "city_bucketed_STELLENBOSCH",
+      "val_rmse_log1p": 0.5441703370039915,
+      "is_improvement": true
+    },
+    {
+      "step": 63,
+      "feature_index": 89,
+      "feature_name": "bal_mean_all",
+      "val_rmse_log1p": 0.5440738442187925,
+      "is_improvement": true
+    },
+    {
+      "step": 64,
+      "feature_index": 319,
+      "feature_name": "city_bucketed_ROODEPOORT",
+      "val_rmse_log1p": 0.5439987574028743,
+      "is_improvement": true
+    },
+    {
+      "step": 65,
+      "feature_index": 194,
+      "feature_name": "IndustryCategory_Retail Trade",
+      "val_rmse_log1p": 0.5439234600033153,
+      "is_improvement": true
+    },
+    {
+      "step": 66,
+      "feature_index": 87,
+      "feature_name": "days_since_last_txn",
+      "val_rmse_log1p": 0.5438507742937757,
+      "is_improvement": true
+    },
+    {
+      "step": 67,
+      "feature_index": 356,
+      "feature_name": "int_bal_to_amount3m",
+      "val_rmse_log1p": 0.5437549040677881,
+      "is_improvement": true
+    },
+    {
+      "step": 68,
+      "feature_index": 284,
+      "feature_name": "ContactPreference_No Response",
+      "val_rmse_log1p": 0.5436873542559804,
+      "is_improvement": true
+    },
+    {
+      "step": 69,
+      "feature_index": 1,
+      "feature_name": "txn_amount_sum_all",
+      "val_rmse_log1p": 0.5436173509501452,
+      "is_improvement": true
+    },
+    {
+      "step": 70,
+      "feature_index": 8,
+      "feature_name": "txn_amount_sum_1m",
+      "val_rmse_log1p": 0.5435328879230107,
+      "is_improvement": true
+    },
+    {
+      "step": 71,
+      "feature_index": 21,
+      "feature_name": "txn_amount_mean_6m",
+      "val_rmse_log1p": 0.5434051796811805,
+      "is_improvement": true
+    },
+    {
+      "step": 72,
+      "feature_index": 18,
+      "feature_name": "txn_abs_amount_sum_3m",
+      "val_rmse_log1p": 0.5433309570938213,
+      "is_improvement": true
+    },
+    {
+      "step": 73,
+      "feature_index": 181,
+      "feature_name": "IndustryCategory_Agriculture, Forestry & Fishing",
+      "val_rmse_log1p": 0.5432609325586709,
+      "is_improvement": true
+    },
+    {
+      "step": 74,
+      "feature_index": 230,
+      "feature_name": "CountryCodeNationality_FR",
+      "val_rmse_log1p": 0.5431978520413611,
+      "is_improvement": true
+    },
+    {
+      "step": 75,
+      "feature_index": 143,
+      "feature_name": "IncomeCategory_High Income",
+      "val_rmse_log1p": 0.5431358869396286,
+      "is_improvement": true
+    },
+    {
+      "step": 76,
+      "feature_index": 289,
+      "feature_name": "city_bucketed_BENONI",
+      "val_rmse_log1p": 0.543082637964976,
+      "is_improvement": true
+    },
+    {
+      "step": 77,
+      "feature_index": 238,
+      "feature_name": "CountryCodeNationality_IN",
+      "val_rmse_log1p": 0.5430307410116748,
+      "is_improvement": true
+    },
+    {
+      "step": 78,
+      "feature_index": 188,
+      "feature_name": "IndustryCategory_Mining & Quarrying",
+      "val_rmse_log1p": 0.5429781984461299,
+      "is_improvement": true
+    },
+    {
+      "step": 79,
+      "feature_index": 253,
+      "feature_name": "CountryCodeNationality_MW",
+      "val_rmse_log1p": 0.5429250320767466,
+      "is_improvement": true
+    },
+    {
+      "step": 80,
+      "feature_index": 105,
+      "feature_name": "type_debit_orders_standing_orders_amount_all",
+      "val_rmse_log1p": 0.5428809378332428,
+      "is_improvement": true
+    },
+    {
+      "step": 81,
+      "feature_index": 322,
+      "feature_name": "city_bucketed_SAXONWOLD",
+      "val_rmse_log1p": 0.5428382150163765,
+      "is_improvement": true
+    },
+    {
+      "step": 82,
+      "feature_index": 287,
+      "feature_name": "city_bucketed_ALBERTON",
+      "val_rmse_log1p": 0.5428037695907229,
+      "is_improvement": true
+    },
+    {
+      "step": 83,
+      "feature_index": 195,
+      "feature_name": "IndustryCategory_Transportation & Warehousing",
+      "val_rmse_log1p": 0.5427679079696865,
+      "is_improvement": true
+    },
+    {
+      "step": 84,
+      "feature_index": 313,
+      "feature_name": "city_bucketed_PIETERMARITZBURG",
+      "val_rmse_log1p": 0.5427289490475405,
+      "is_improvement": true
+    },
+    {
+      "step": 85,
+      "feature_index": 255,
+      "feature_name": "CountryCodeNationality_NA",
+      "val_rmse_log1p": 0.5426851249831887,
+      "is_improvement": true
+    },
+    {
+      "step": 86,
+      "feature_index": 211,
+      "feature_name": "CountryCodeNationality_BE",
+      "val_rmse_log1p": 0.5426479291478278,
+      "is_improvement": true
+    },
+    {
+      "step": 87,
+      "feature_index": 262,
+      "feature_name": "CountryCodeNationality_RU",
+      "val_rmse_log1p": 0.5426140583165505,
+      "is_improvement": true
+    },
+    {
+      "step": 88,
+      "feature_index": 180,
+      "feature_name": "IndustryCategory_Accommodation & Food Services",
+      "val_rmse_log1p": 0.5425831950509016,
+      "is_improvement": true
+    },
+    {
+      "step": 89,
+      "feature_index": 237,
+      "feature_name": "CountryCodeNationality_IL",
+      "val_rmse_log1p": 0.542552276546695,
+      "is_improvement": true
+    },
+    {
+      "step": 90,
+      "feature_index": 210,
+      "feature_name": "CountryCodeNationality_AU",
+      "val_rmse_log1p": 0.5425228222357265,
+      "is_improvement": true
+    },
+    {
+      "step": 91,
+      "feature_index": 280,
+      "feature_name": "CertificationTypeDescription_Postgraduate Education",
+      "val_rmse_log1p": 0.5424932375810834,
+      "is_improvement": true
+    },
+    {
+      "step": 92,
+      "feature_index": 257,
+      "feature_name": "CountryCodeNationality_NL",
+      "val_rmse_log1p": 0.5424637993699538,
+      "is_improvement": true
+    },
+    {
+      "step": 93,
+      "feature_index": 156,
+      "feature_name": "ClientType_Individual \u2013 Adult",
+      "val_rmse_log1p": 0.5424330255522493,
+      "is_improvement": true
+    },
+    {
+      "step": 94,
+      "feature_index": 25,
+      "feature_name": "txn_amount_std_12m",
+      "val_rmse_log1p": 0.5424038543848857,
+      "is_improvement": true
+    },
+    {
+      "step": 95,
+      "feature_index": 306,
+      "feature_name": "city_bucketed_MISSING",
+      "val_rmse_log1p": 0.5423791570169725,
+      "is_improvement": true
+    },
+    {
+      "step": 96,
+      "feature_index": 305,
+      "feature_name": "city_bucketed_MILNERTON",
+      "val_rmse_log1p": 0.5423566741450546,
+      "is_improvement": true
+    },
+    {
+      "step": 97,
+      "feature_index": 340,
+      "feature_name": "fin_investments_nir_mean",
+      "val_rmse_log1p": 0.5423350600379203,
+      "is_improvement": true
+    },
+    {
+      "step": 98,
+      "feature_index": 209,
+      "feature_name": "CountryCodeNationality_AT",
+      "val_rmse_log1p": 0.5423150266062563,
+      "is_improvement": true
+    },
+    {
+      "step": 99,
+      "feature_index": 298,
+      "feature_name": "city_bucketed_GEORGE",
+      "val_rmse_log1p": 0.5422941559617327,
+      "is_improvement": true
+    },
+    {
+      "step": 100,
+      "feature_index": 293,
+      "feature_name": "city_bucketed_CENTURION",
+      "val_rmse_log1p": 0.5422732159064598,
+      "is_improvement": true
+    }
+  ],
+  "best_step": {
+    "step": 100,
+    "feature_index": 293,
+    "feature_name": "city_bucketed_CENTURION",
+    "val_rmse_log1p": 0.5422732159064598,
+    "is_improvement": true
+  },
+  "selection_alpha": 0.001,
+  "selection_split_seed": 42,
+  "train_val_split": 0.8
+}

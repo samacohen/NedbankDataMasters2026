@@ -1,0 +1,74 @@
+
+======================================================================
+Phase 4b: LightGBM pivot
+======================================================================
+  features: 397 (names sanitized for LightGBM)
+  train fold: 6688, val fold: 1672
+
+======================================================================
+Train LightGBM with early stopping on val
+======================================================================
+[100]	train's rmse: 0.271043	val's rmse: 0.394001
+[200]	train's rmse: 0.198671	val's rmse: 0.389575
+[300]	train's rmse: 0.158007	val's rmse: 0.389978
+
+  best iteration: 231
+  HELD-OUT 20% val RMSLE: 0.38893
+  baseline B2 actual_train was 0.4826; Lasso target was 0.46
+
+======================================================================
+Refit on full train data
+======================================================================
+  in-sample train RMSLE: 0.19746
+  test pred stats: min=1.68 max=1160.33 mean=138.63 median=101.75
+
+======================================================================
+Top 30 features by gain
+======================================================================
+                         feature         gain  split
+                    txn_count_2m 91321.283375    215
+                   txn_count_m01 43743.646186    263
+                    txn_count_1m 19962.899400    243
+                    txn_count_3m 12398.857667    169
+                    txn_count_6m  3745.181781    296
+type_transfers_payments_count_3m  3661.162649    146
+                   txn_count_12m  2541.617956    337
+type_transfers_payments_count_6m   676.264242    119
+                txn_count_cv_12m   601.899169    401
+     CustomerBankingType_PRIMARY   563.465683     64
+            int_tenure_x_count3m   498.318913    128
+            days_since_first_txn   473.050702    209
+                      age_capped   458.594469    314
+           int_entropy_x_count3m   386.465140    152
+                   txn_count_m10   382.030672    186
+         int_recency_ratio_1m_3m   369.386994    337
+                   txn_count_m11   338.588707    182
+                   txn_count_all   305.127608    172
+              txn_amount_mean_3m   298.970870    111
+               txn_amount_std_1m   297.030420    125
+               int_age_x_count3m   285.170078    114
+             days_since_last_txn   278.692394    171
+                     bal_min_all   275.796148    170
+           txn_amount_median_all   271.628901    218
+                        bal_last   269.616358    236
+              txn_abs_amount_m01   267.250929    116
+              txn_abs_amount_m05   266.384995    149
+                   txn_count_m04   242.460490    149
+           int_freq_ratio_3m_12m   235.760208    247
+              txn_abs_amount_m04   228.569071    165
+
+======================================================================
+Generate submission
+======================================================================
+  ✓ L2_lightgbm: wrote L2_lightgbm__raw_local.csv + L2_lightgbm__log1p_zindi.csv
+    pred stats: min=1.68 max=1160.33 mean=138.63 median=101.75
+
+======================================================================
+Phase 4b summary
+======================================================================
+  best iter             : 231
+  held-out val RMSLE    : 0.38893
+  in-sample train RMSLE : 0.19746
+  projected public LB   : ~0.4089
+
+  Sam: upload artifacts/submissions/L2_lightgbm__log1p_zindi.csv

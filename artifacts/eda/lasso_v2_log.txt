@@ -1,0 +1,79 @@
+
+======================================================================
+Phase 4 v2 — Lasso with winsorization + RobustScaler
+======================================================================
+  TRUNCATING at step 28: improvement at step 29 was 0.00049 < threshold 0.0005
+  features: 363 total → 100 selected by greedy → 28 after MIN_IMPROVEMENT=0.0005 truncation
+  train fold: 6688, val fold: 1672
+
+======================================================================
+Winsorize features at [0.5%, 99.5%] using train-fold percentiles
+======================================================================
+  features with |bounds| > 1e6:
+    txn_abs_amount_sum_all                    lo=4.512e+01  hi=1.431e+08
+    txn_abs_amount_sum_12m                    lo=2.698e+00  hi=5.512e+07
+    txn_abs_amount_sum_3m                     lo=0.000e+00  hi=1.622e+07
+    type_interest_investments_amount_all      lo=0.000e+00  hi=1.540e+07
+    income_raw                                lo=0.000e+00  hi=1.222e+07
+    txn_abs_amount_sum_1m                     lo=0.000e+00  hi=6.497e+06
+    txn_abs_amount_m08                        lo=0.000e+00  hi=6.381e+06
+    txn_abs_amount_m03                        lo=0.000e+00  hi=6.331e+06
+    txn_abs_amount_m06                        lo=0.000e+00  hi=6.228e+06
+    txn_abs_amount_m12                        lo=0.000e+00  hi=5.915e+06
+    txn_abs_amount_m09                        lo=0.000e+00  hi=5.893e+06
+    txn_abs_amount_m02                        lo=0.000e+00  hi=5.889e+06
+    txn_abs_amount_m11                        lo=0.000e+00  hi=5.718e+06
+    type_debit_orders_standing_orders_amount_all  lo=0.000e+00  hi=5.716e+06
+    txn_abs_amount_m04                        lo=0.000e+00  hi=5.613e+06
+  X_tr_s after winsor + scale: max=6.409e+05  min=-8.720e+05
+
+======================================================================
+Alpha tuning on selected features × winsorized real period
+======================================================================
+  alpha=0.000100  val_rmsle=0.55999  nonzero=27
+  alpha=0.000154  val_rmsle=0.56004  nonzero=27
+  alpha=0.000237  val_rmsle=0.56013  nonzero=27
+  alpha=0.000365  val_rmsle=0.56026  nonzero=27
+  alpha=0.000562  val_rmsle=0.56047  nonzero=27
+  alpha=0.000866  val_rmsle=0.56069  nonzero=26
+  alpha=0.001334  val_rmsle=0.56095  nonzero=25
+  alpha=0.002054  val_rmsle=0.56123  nonzero=25
+  alpha=0.003162  val_rmsle=0.56179  nonzero=25
+  alpha=0.004870  val_rmsle=0.56297  nonzero=25
+  alpha=0.007499  val_rmsle=0.56528  nonzero=24
+  alpha=0.011548  val_rmsle=0.56975  nonzero=24
+  alpha=0.017783  val_rmsle=0.57931  nonzero=23
+  alpha=0.027384  val_rmsle=0.59198  nonzero=20
+  alpha=0.042170  val_rmsle=0.61387  nonzero=15
+  alpha=0.064938  val_rmsle=0.64264  nonzero=15
+  alpha=0.100000  val_rmsle=0.68359  nonzero=13
+  alpha=0.153993  val_rmsle=0.72619  nonzero=13
+  alpha=0.237137  val_rmsle=0.79243  nonzero=9
+  alpha=0.365174  val_rmsle=0.88094  nonzero=7
+  alpha=0.562341  val_rmsle=1.04064  nonzero=6
+  alpha=0.865964  val_rmsle=1.12406  nonzero=5
+  alpha=1.333521  val_rmsle=1.17286  nonzero=3
+  alpha=2.053525  val_rmsle=1.24274  nonzero=2
+  alpha=3.162278  val_rmsle=1.26121  nonzero=0
+
+  best alpha: 0.000100, val_rmsle=0.55999
+
+======================================================================
+Refit on full train data with best alpha
+======================================================================
+  final non-zero coef: 27/28
+  in-sample train RMSLE: 0.56458
+  test pred stats: min=0.44 max=5000.00 mean=152.82 median=82.10
+  ✓ L1b_lasso_winsor: wrote L1b_lasso_winsor__raw_local.csv + L1b_lasso_winsor__log1p_zindi.csv
+    pred stats: min=0.44 max=5000.00 mean=152.82 median=82.10
+
+======================================================================
+Phase 4 v2 summary
+======================================================================
+  best alpha           : 0.000100
+  val RMSLE            : 0.55999
+  in-sample train RMSLE: 0.56458
+  projected public LB  : ~0.5800
+  vs LGBM val 0.38893  : +0.17106
+
+  Sam: upload artifacts/submissions/L1b_lasso_winsor__log1p_zindi.csv (or wait for ensemble)
