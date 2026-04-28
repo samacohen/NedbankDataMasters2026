@@ -13,3 +13,22 @@ Stage 1 — find best_iter via 80/20 split
 Stage 2 — multi-seed bagging on FULL train (5 seeds)
 ======================================================================
   seed=0  in-bag val rmsle=0.26730
+  seed=1  in-bag val rmsle=0.26899
+  seed=2  in-bag val rmsle=0.27038
+  seed=3  in-bag val rmsle=0.26773
+  seed=4  in-bag val rmsle=0.26883
+
+  averaged in-bag val rmsle: 0.26732
+  averaged test pred: min=2.30 max=1128.08 mean=138.54 median=102.46
+  ✓ L8_catboost: wrote L8_catboost__raw_local.csv + L8_catboost__log1p_zindi.csv
+    pred stats: min=2.30 max=1128.08 mean=138.54 median=102.46
+
+======================================================================
+Phase 4h summary
+======================================================================
+  best_iter            : 906
+  sentinel val RMSLE   : 0.38156
+  averaged val RMSLE   : 0.26732
+  L7 LGBM was          : 0.376 sentinel
+
+  Sam: upload artifacts/submissions/L8_catboost__log1p_zindi.csv

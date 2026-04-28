@@ -1,0 +1,47 @@
+
+======================================================================
+Phase 5 — Ensemble of LGBM + CatBoost submissions
+======================================================================
+  loaded L3_lgbm_tuned: 3584 preds, mean=137.98, median=100.79
+  loaded L7_lgbm_v2: 3584 preds, mean=138.27, median=101.15
+  loaded L8_catboost: 3584 preds, mean=138.54, median=102.46
+  loaded L5_lgbm_kfold: 3584 preds, mean=137.46, median=100.98
+
+======================================================================
+E1 — simple average L7 + L8
+======================================================================
+  E1 stats: min=2.14 max=1063.79 mean=138.41 median=101.71
+  log-pred correlation between L7 and L8: 0.9982
+  (lower correlation = more diversity = better ensemble lift)
+
+======================================================================
+E2 — 3-model average L3 + L7 + L8
+======================================================================
+  E2 stats: min=2.10 max=1040.41 mean=138.26 median=101.33
+  log-pred correlations: L3-L7=0.9985, L3-L8=0.9973
+
+======================================================================
+E3 — weighted blend favoring stronger model
+======================================================================
+  weights: L3=0.20, L7=0.50, L8=0.30
+  E3 stats: min=2.08 max=1037.17 mean=138.30 median=101.42
+
+======================================================================
+Save ensemble submissions
+======================================================================
+  ✓ E1_avg_l7_l8: wrote E1_avg_l7_l8__raw_local.csv + E1_avg_l7_l8__log1p_zindi.csv
+    pred stats: min=2.14 max=1063.79 mean=138.41 median=101.71
+  ✓ E2_avg_l3_l7_l8: wrote E2_avg_l3_l7_l8__raw_local.csv + E2_avg_l3_l7_l8__log1p_zindi.csv
+    pred stats: min=2.10 max=1040.41 mean=138.26 median=101.33
+  ✓ E3_weighted_l3_l7_l8: wrote E3_weighted_l3_l7_l8__raw_local.csv + E3_weighted_l3_l7_l8__log1p_zindi.csv
+    pred stats: min=2.08 max=1037.17 mean=138.30 median=101.42
+
+======================================================================
+Phase 5 ensemble summary
+======================================================================
+  Three ensemble candidates created. Recommended order to submit:
+    1. E1_avg_l7_l8       (cleanest, two v2-feature models)
+    2. E3_weighted_l3_l7_l8 (uses LB-strongest L3 lightly weighted)
+    3. E2_avg_l3_l7_l8    (equal-weight 3-way)
+
+  Sam: upload one of these and tell me the score; I'll iterate.

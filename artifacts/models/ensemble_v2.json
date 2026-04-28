@@ -1,0 +1,18 @@
+{
+  "available_models": [
+    "L3_lgbm_tuned",
+    "L7_lgbm_v2",
+    "L8_catboost",
+    "L5_lgbm_kfold"
+  ],
+  "log_correlations": {
+    "L7_L8": 0.9982329847020422,
+    "L3_L7": 0.9984652037212186,
+    "L3_L8": 0.9972947293698676
+  },
+  "ensembles": {
+    "E1_avg_l7_l8": "artifacts/submissions/E1_avg_l7_l8__log1p_zindi.csv",
+    "E2_avg_l3_l7_l8": "artifacts/submissions/E2_avg_l3_l7_l8__log1p_zindi.csv",
+    "E3_weighted_l3_l7_l8": "artifacts/submissions/E3_weighted_l3_l7_l8__log1p_zindi.csv"
+  }
+}
