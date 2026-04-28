@@ -1,0 +1,296 @@
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+
+======================================================================
+Phase 3b: Feature sanity + multicollinearity pruning
+======================================================================
+  synth shape: (11944, 398), real shape: (11944, 398)
+
+======================================================================
+1. Sanity — top features by |corr| with targets (training set only)
+======================================================================
+
+  Top 30 features by |log-corr with synthetic target| (built from cutoff 2015-07-31):
+                          feature  log_corr_synthetic_target  log_corr_actual_target
+                     txn_count_6m                   0.769305                0.768186
+                     txn_count_3m                   0.767315                0.768699
+                    txn_count_12m                   0.765929                0.765230
+            int_entropy_x_count3m                   0.765155                0.766448
+                     txn_count_2m                   0.763383                0.766848
+             int_tenure_x_count3m                   0.757839                0.755729
+                     txn_count_1m                   0.754377                0.758599
+                    txn_count_m01                   0.752596                0.756996
+                    txn_count_m02                   0.749682                0.749760
+                    txn_count_m03                   0.746490                0.743962
+                    txn_count_all                   0.745149                0.743114
+                int_age_x_count3m                   0.744741                0.747784
+ type_transfers_payments_count_6m                   0.740951                0.741396
+ type_transfers_payments_count_3m                   0.739087                0.741299
+                    txn_count_m05                   0.738919                0.733551
+                    txn_count_m04                   0.734943                0.731909
+                    txn_count_m06                   0.729405                0.731274
+                    txn_count_m08                   0.726466                0.724276
+                    txn_count_m09                   0.725356                0.716268
+                    txn_count_m07                   0.723253                0.719457
+type_transfers_payments_count_all                   0.721119                0.720434
+                    txn_count_m10                   0.720124                0.714728
+                    txn_count_m11                   0.719715                0.718042
+                    txn_count_m12                   0.705789                0.713338
+             int_income_x_count3m                   0.676143                0.674066
+            int_income_x_count12m                   0.670738                0.669316
+      type_charges_fees_count_all                   0.577486                0.569083
+       type_charges_fees_count_6m                   0.562461                0.552650
+       type_charges_fees_count_3m                   0.543492                0.548189
+      CustomerBankingType_PRIMARY                   0.501079                0.494934
+
+  Top 30 features by |log-corr with ACTUAL train target| (built from cutoff 2015-10-31):
+                          feature  log_corr_synthetic_target  log_corr_actual_target
+                     txn_count_3m                   0.767315                0.768699
+                     txn_count_6m                   0.769305                0.768186
+                     txn_count_2m                   0.763383                0.766848
+            int_entropy_x_count3m                   0.765155                0.766448
+                    txn_count_12m                   0.765929                0.765230
+                     txn_count_1m                   0.754377                0.758599
+                    txn_count_m01                   0.752596                0.756996
+             int_tenure_x_count3m                   0.757839                0.755729
+                    txn_count_m02                   0.749682                0.749760
+                int_age_x_count3m                   0.744741                0.747784
+                    txn_count_m03                   0.746490                0.743962
+                    txn_count_all                   0.745149                0.743114
+ type_transfers_payments_count_6m                   0.740951                0.741396
+ type_transfers_payments_count_3m                   0.739087                0.741299
+                    txn_count_m05                   0.738919                0.733551
+                    txn_count_m04                   0.734943                0.731909
+                    txn_count_m06                   0.729405                0.731274
+                    txn_count_m08                   0.726466                0.724276
+type_transfers_payments_count_all                   0.721119                0.720434
+                    txn_count_m07                   0.723253                0.719457
+                    txn_count_m11                   0.719715                0.718042
+                    txn_count_m09                   0.725356                0.716268
+                    txn_count_m10                   0.720124                0.714728
+                    txn_count_m12                   0.705789                0.713338
+             int_income_x_count3m                   0.676143                0.674066
+            int_income_x_count12m                   0.670738                0.669316
+      type_charges_fees_count_all                   0.577486                0.569083
+       type_charges_fees_count_6m                   0.562461                0.552650
+       type_charges_fees_count_3m                   0.543492                0.548189
+      CustomerBankingType_PRIMARY                   0.501079                0.494934
+
+======================================================================
+2. Pairwise feature correlation pruning (threshold |corr| > 0.95)
+======================================================================
+  computing 397 x 397 corr matrix...
+  found 84 feature pairs with |corr| > 0.95
+  highest 10:
+    days_since_first_txn                          ↔ customer_tenure_months                         corr=1.0000
+    txn_count_1m                                  ↔ txn_count_m01                                  corr=0.9996
+    CustomerOnboardingChannel_FACE-TO-FACE        ↔ CustomerOnboardingChannel_NON-FACE-TO-FACE     corr=0.9988
+    txn_abs_amount_sum_1m                         ↔ txn_abs_amount_m01                             corr=0.9960
+    txn_count_2m                                  ↔ txn_count_3m                                   corr=0.9937
+    Gender_F                                      ↔ Gender_M                                       corr=0.9934
+    LowIncomeFlag_N                               ↔ LowIncomeFlag_Y                                corr=0.9918
+    txn_abs_amount_sum_all                        ↔ type_transfers_payments_amount_all             corr=0.9916
+    txn_count_all                                 ↔ type_transfers_payments_count_all              corr=0.9913
+    txn_count_3m                                  ↔ int_tenure_x_count3m                           corr=0.9906
+
+  pruning result: dropped 34 of 397 → 363 kept
+
+======================================================================
+3. Save pruned matrices
+======================================================================
+  → saved /home/sam/Code/jobs/nedbank/artifacts/features/synthetic_features_pruned.parquet ((11944, 364))
+  → saved /home/sam/Code/jobs/nedbank/artifacts/features/real_features_pruned.parquet ((11944, 364))
+  → saved /home/sam/Code/jobs/nedbank/artifacts/models/feature_pruning.json
+  → saved /home/sam/Code/jobs/nedbank/artifacts/models/feature_target_correlations.csv
+
+  ✓ Phase 3b complete

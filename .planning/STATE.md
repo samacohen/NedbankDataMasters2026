@@ -3,14 +3,15 @@
 **Project:** Nedbank Transaction Volume Forecasting Challenge
 **Started:** 2026-04-28
 **Submission deadline:** 2026-05-03
-**Current phase:** Phase 3 — Feature Engineering (next up)
+**Current phase:** Phase 4 — Lasso Modeling (in progress)
 
 ## Phase status
 
 | # | Phase | Status |
 |---|-------|--------|
 | 1 | EDA + Data Quality | ✓ complete |
-| 2 | Baseline + Submission Plumbing | ✓ complete (awaiting Sam's manual upload) |
+| 2 | Baseline + Submission Plumbing | ✓ complete (B1=1.39, B2=0.503 on public LB) |
+| 3 | Feature Engineering + Pruning | ✓ complete (363 features after pruning from 397) |
 | 3 | Feature Engineering | pending |
 | 4 | Lasso Modeling | pending |
 | 4b | LightGBM Pivot (conditional) | conditional |

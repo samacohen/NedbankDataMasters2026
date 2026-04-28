@@ -1,0 +1,312 @@
+
+======================================================================
+Phase 3: Feature Engineering
+======================================================================
+  customers: train=8360 test=3584 total=11944
+
+======================================================================
+Building synthetic (cutoff 2015-07-31) feature matrix (cutoff=2015-07-31)
+======================================================================
+    [TXN-AGG] all-time aggregates
+    [TXN-AGG] windowed aggregates 1m 2m 3m 6m 12m /home/sam/Code/jobs/nedbank/scripts/03_features.py:197: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["days_since_last_txn"] = (history_end - last_txn).dt.days.fillna(9999).astype(float)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:198: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["days_since_first_txn"] = (history_end - first_txn).dt.days.fillna(0).astype(float)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:199: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["customer_tenure_months"] = feats["days_since_first_txn"] / 30.44
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:203: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_mean_all"] = g_all["StatementBalance"].mean().reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:204: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_std_all"] = g_all["StatementBalance"].std().reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:205: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_max_all"] = g_all["StatementBalance"].max().reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:206: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_min_all"] = g_all["StatementBalance"].min().reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:212: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_last"] = last_balance.reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:213: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_range_all"] = feats["bal_max_all"] - feats["bal_min_all"]
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:247: UserWarning: 'where' used without 'out', expect unitialized memory in output. If this is intentional, use out=None.
+  type_probs = np.divide(type_counts, np.maximum(type_totals, eps), where=type_totals > 0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:249: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["txn_type_entropy_all"] = -(type_probs * np.log(type_probs)).sum(axis=1)
+
+    [TXN-DC] debit/credit splits
+    [TXN-MONTHLY] per-month counts last 12 months
+    [TXN-DYN] trends, slopes, stability
+    [TXN-BAL] balance dynamics
+    [TXN-TYPE] per-type counts/amounts
+    [TXN] 162 features built for 11944 customers
+    [DEMO] 195 features built (age + one-hot + income)
+    [FIN] 25 features built
+    [INT] 15 interaction features built
+
+  ✓ synthetic (cutoff 2015-07-31) matrix built: shape=(11944, 398), features=397
+  → saved /home/sam/Code/jobs/nedbank/artifacts/features/synthetic_features.parquet (8.7 MB)
+
+======================================================================
+Building real (cutoff 2015-10-31) feature matrix (cutoff=2015-10-31)
+======================================================================
+    [TXN-AGG] all-time aggregates
+    [TXN-AGG] windowed aggregates 1m 2m 3m 6m 12m /home/sam/Code/jobs/nedbank/scripts/03_features.py:197: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["days_since_last_txn"] = (history_end - last_txn).dt.days.fillna(9999).astype(float)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:198: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["days_since_first_txn"] = (history_end - first_txn).dt.days.fillna(0).astype(float)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:199: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["customer_tenure_months"] = feats["days_since_first_txn"] / 30.44
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:203: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_mean_all"] = g_all["StatementBalance"].mean().reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:204: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_std_all"] = g_all["StatementBalance"].std().reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:205: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_max_all"] = g_all["StatementBalance"].max().reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:206: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_min_all"] = g_all["StatementBalance"].min().reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:212: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_last"] = last_balance.reindex(feats.index, fill_value=0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:213: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["bal_range_all"] = feats["bal_max_all"] - feats["bal_min_all"]
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:230: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:233: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_amount_all"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats[f"type_{slug}_count_{window_name}"] = (
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:247: UserWarning: 'where' used without 'out', expect unitialized memory in output. If this is intentional, use out=None.
+  type_probs = np.divide(type_counts, np.maximum(type_totals, eps), where=type_totals > 0)
+/home/sam/Code/jobs/nedbank/scripts/03_features.py:249: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  feats["txn_type_entropy_all"] = -(type_probs * np.log(type_probs)).sum(axis=1)
+
+    [TXN-DC] debit/credit splits
+    [TXN-MONTHLY] per-month counts last 12 months
+    [TXN-DYN] trends, slopes, stability
+    [TXN-BAL] balance dynamics
+    [TXN-TYPE] per-type counts/amounts
+    [TXN] 162 features built for 11944 customers
+    [DEMO] 195 features built (age + one-hot + income)
+    [FIN] 25 features built
+    [INT] 15 interaction features built
+
+  ✓ real (cutoff 2015-10-31) matrix built: shape=(11944, 398), features=397
+  → saved /home/sam/Code/jobs/nedbank/artifacts/features/real_features.parquet (8.8 MB)
+
+======================================================================
+Phase 3 sanity
+======================================================================
+  ✓ shape match: (11944, 398)
+  ✓ columns match: 398 columns
+
+  feature group counts:
+    TXN-AGG       : 31
+    TXN-DC        : 36
+    TXN-MONTHLY   : 26
+    TXN-DYN       : 10
+    TXN-BAL       : 6
+    TXN-TYPE      : 53
+    DEMO          : 195
+    FIN           : 25
+    INT           : 15
+
+  → saved feature manifest
