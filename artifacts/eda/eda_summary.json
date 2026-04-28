@@ -1,0 +1,143 @@
+{
+  "shapes": {
+    "train": [
+      8360,
+      2
+    ],
+    "test": [
+      3584,
+      1
+    ],
+    "demographics": [
+      11944,
+      17
+    ],
+    "financials": [
+      372245,
+      6
+    ],
+    "transactions": [
+      18017073,
+      9
+    ]
+  },
+  "target": {
+    "mean": 144.96901913875598,
+    "median": 102.0,
+    "std": 152.15672504581156,
+    "min": 1,
+    "max": 1794,
+    "zeros_pct": 0.0,
+    "skewness_raw": 2.407140580314274,
+    "skewness_log1p": -0.6176140211472021,
+    "log_transform_decision": "yes"
+  },
+  "missingness": {
+    "train": {
+      "UniqueID": 0.0,
+      "next_3m_txn_count": 0.0
+    },
+    "test": {
+      "UniqueID": 0.0
+    },
+    "demographics": {
+      "UniqueID": 0.0,
+      "BirthDate": 0.0,
+      "Gender": 0.0027628935030140655,
+      "IncomeCategory": 0.0,
+      "CustomerStatus": 0.0,
+      "ClientType": 0.0,
+      "MaritalStatus": 0.0,
+      "OccupationCategory": 0.0,
+      "IndustryCategory": 0.0,
+      "CustomerBankingType": 0.033908238446081714,
+      "CustomerOnboardingChannel": 8.372404554588077e-05,
+      "ResidentialCityName": 0.0013395847287340924,
+      "CountryCodeNationality": 0.000753516409912927,
+      "AnnualGrossIncome": 0.061955793703951774,
+      "LowIncomeFlag": 0.004018754186202277,
+      "CertificationTypeDescription": 0.0,
+      "ContactPreference": 0.0
+    },
+    "financials": {
+      "UniqueID": 0.0,
+      "AccountID": 0.14418998240406183,
+      "RunDate": 0.0,
+      "Product": 0.0,
+      "NetInterestIncome": 8.059208317102983e-06,
+      "NetInterestRevenue": 0.0003277411382288547
+    },
+    "transactions": {
+      "UniqueID": 0.0,
+      "AccountID": 0.0,
+      "TransactionDate": 0.0,
+      "TransactionAmount": 0.0,
+      "TransactionTypeDescription": 0.0,
+      "TransactionBatchDescription": 0.0,
+      "StatementBalance": 3.7186950399768043e-06,
+      "IsDebitCredit": 0.0,
+      "ReversalTypeDescription": 0.0
+    }
+  },
+  "leakage": {
+    "txn_max_date": "2015-10-31 00:00:00",
+    "txn_min_date": "2012-12-25 00:00:00",
+    "fin_max_date": "2015-10-31 00:00:00",
+    "fin_min_date": "2013-12-25 00:00:00",
+    "txn_rows_in_target_window": 0,
+    "fin_rows_in_target_window": 0,
+    "passed": true
+  },
+  "join_coverage": {
+    "train_size": 8360,
+    "test_size": 3584,
+    "demographics_coverage_union": 11944,
+    "transactions_coverage_union": 11944,
+    "financials_coverage_union": 11377,
+    "train_without_txn": 0,
+    "test_without_txn": 0,
+    "train_without_fin": 403,
+    "test_without_fin": 164,
+    "train_without_demo": 0,
+    "test_without_demo": 0
+  },
+  "window_correlations": {
+    "lag_3m_aug_oct_2015": {
+      "pearson": 0.9436241955052355,
+      "spearman": 0.9464461967051448,
+      "log_pearson": 0.928687886584523,
+      "mean_count": 141.86028708133972
+    },
+    "lag_6m_may_jul_2015": {
+      "pearson": 0.9089940603176789,
+      "spearman": 0.9081833630762459,
+      "log_pearson": 0.8465487973769731,
+      "mean_count": 138.3633971291866
+    },
+    "lag_9m_feb_apr_2015": {
+      "pearson": 0.8880871841505739,
+      "spearman": 0.8807988196113211,
+      "log_pearson": 0.7970653675957982,
+      "mean_count": 132.50167464114833
+    },
+    "lag_12m_nov14_jan15": {
+      "pearson": 0.8783188573432218,
+      "spearman": 0.8675749171542888,
+      "log_pearson": 0.7725125487030425,
+      "mean_count": 137.03205741626795
+    },
+    "lag_15m_aug_oct_2014": {
+      "pearson": 0.8545240076429406,
+      "spearman": 0.8458955091489575,
+      "log_pearson": 0.752653942561622,
+      "mean_count": 134.41255980861243
+    },
+    "lag_24m_nov13_jan14": {
+      "pearson": 0.8029150954645341,
+      "spearman": 0.7980212906317286,
+      "log_pearson": 0.7005659711750759,
+      "mean_count": 132.8494019138756
+    }
+  },
+  "seasonality_dominates_persistence": false
+}
