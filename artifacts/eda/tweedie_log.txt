@@ -1,0 +1,37 @@
+
+======================================================================
+Phase 4i — LightGBM Tweedie (variance_power=1.5)
+======================================================================
+  features: 463
+
+======================================================================
+Stage 1 — best_iter via 80/20 split
+======================================================================
+  best_iter=458, val_rmsle=0.39433
+  vs L7 sentinel (0.37637): improvement -0.01796
+
+======================================================================
+Stage 2 — multi-seed bagging on FULL train (7 seeds)
+======================================================================
+  seed=0  in-bag val rmsle=0.28627
+  seed=1  in-bag val rmsle=0.28720
+  seed=2  in-bag val rmsle=0.28809
+  seed=3  in-bag val rmsle=0.28650
+  seed=4  in-bag val rmsle=0.28741
+  seed=5  in-bag val rmsle=0.28810
+  seed=6  in-bag val rmsle=0.28655
+
+  averaged in-bag val rmsle: 0.28645
+  averaged test pred: min=2.57 max=1221.45 mean=142.01 median=103.03
+  ✓ L9_tweedie_lgbm: wrote L9_tweedie_lgbm__raw_local.csv + L9_tweedie_lgbm__log1p_zindi.csv
+    pred stats: min=2.57 max=1221.45 mean=142.01 median=103.03
+
+======================================================================
+Phase 4i summary
+======================================================================
+  best_iter            : 458
+  sentinel val RMSLE   : 0.39433
+  averaged val RMSLE   : 0.28645
+  L7 sentinel was      : 0.37637 (WORSE)
+
+  Sam: upload artifacts/submissions/L9_tweedie_lgbm__log1p_zindi.csv
