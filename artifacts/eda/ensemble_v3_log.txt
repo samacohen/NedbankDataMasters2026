@@ -1,0 +1,59 @@
+
+======================================================================
+Phase 5 v3 — 4-model ensemble
+======================================================================
+  loaded L7_lgbm_v2: val=0.37637, mean=138.27, median=101.15
+  loaded L8_catboost: val=0.38156, mean=138.54, median=102.46
+  loaded L9_tweedie_lgbm: val=0.39433, mean=142.01, median=103.03
+  loaded L10_xgboost: val=0.37785, mean=138.02, median=100.20
+
+======================================================================
+Pairwise log-prediction correlations
+======================================================================
+                 L7_lgbm_v2  L8_catboost  L9_tweedie_lgbm  L10_xgboost
+L7_lgbm_v2           1.0000       0.9982           0.9978       0.9990
+L8_catboost          0.9982       1.0000           0.9971       0.9982
+L9_tweedie_lgbm      0.9978       0.9971           1.0000       0.9975
+L10_xgboost          0.9990       0.9982           0.9975       1.0000
+
+======================================================================
+E4 — equal-weight L7 + L8 + L10 (top 3 strongest)
+======================================================================
+  E4 stats: min=2.31 max=1059.45 mean=138.28 median=101.18
+  ✓ E4_avg_l7_l8_l10: wrote E4_avg_l7_l8_l10__raw_local.csv + E4_avg_l7_l8_l10__log1p_zindi.csv
+    pred stats: min=2.31 max=1059.45 mean=138.28 median=101.18
+
+======================================================================
+E5 — equal-weight all 4
+======================================================================
+  E5 stats: min=2.37 max=1099.95 mean=139.21 median=101.57
+  ✓ E5_avg_all4: wrote E5_avg_all4__raw_local.csv + E5_avg_all4__log1p_zindi.csv
+    pred stats: min=2.37 max=1099.95 mean=139.21 median=101.57
+
+======================================================================
+E6 — weighted by inverse-val-RMSLE
+======================================================================
+  weight L7_lgbm_v2                = 0.2540
+  weight L8_catboost               = 0.2505
+  weight L9_tweedie_lgbm           = 0.2424
+  weight L10_xgboost               = 0.2530
+  E6 stats: min=2.37 max=1098.50 mean=139.18 median=101.57
+  ✓ E6_weighted_all4: wrote E6_weighted_all4__raw_local.csv + E6_weighted_all4__log1p_zindi.csv
+    pred stats: min=2.37 max=1098.50 mean=139.18 median=101.57
+
+======================================================================
+E7 — heavy L7, equal L8/L10, light Tweedie (manual weights)
+======================================================================
+  weights: L7=0.4, L8=0.25, L10=0.25, L9=0.1
+  E7 stats: min=2.31 max=1066.85 mean=138.65 median=101.48
+  ✓ E7_heavy_l7: wrote E7_heavy_l7__raw_local.csv + E7_heavy_l7__log1p_zindi.csv
+    pred stats: min=2.31 max=1066.85 mean=138.65 median=101.48
+
+======================================================================
+Phase 5 v3 ensemble summary
+======================================================================
+  Recommended order to submit:
+    1. E4_avg_l7_l8_l10  — cleanest, top-3 strongest models equal-weight
+    2. E7_heavy_l7        — manual weights favoring L7
+    3. E6_weighted_all4   — formal weighting incl. Tweedie
+    4. E5_avg_all4        — equal-weight all 4 (sanity)

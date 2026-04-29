@@ -1,0 +1,52 @@
+{
+  "models": {
+    "L7_lgbm_v2": {
+      "description": "LGBM L2 v2",
+      "val_rmsle": 0.37637
+    },
+    "L8_catboost": {
+      "description": "CatBoost L2 v2",
+      "val_rmsle": 0.38156
+    },
+    "L9_tweedie_lgbm": {
+      "description": "Tweedie LGBM",
+      "val_rmsle": 0.39433
+    },
+    "L10_xgboost": {
+      "description": "XGBoost L2 v2",
+      "val_rmsle": 0.37785
+    }
+  },
+  "log_correlation_matrix": {
+    "L7_lgbm_v2": {
+      "L7_lgbm_v2": 0.9999999999999998,
+      "L8_catboost": 0.9982329847020422,
+      "L9_tweedie_lgbm": 0.9977660875928892,
+      "L10_xgboost": 0.9989841185162052
+    },
+    "L8_catboost": {
+      "L7_lgbm_v2": 0.9982329847020422,
+      "L8_catboost": 1.0,
+      "L9_tweedie_lgbm": 0.997061538785949,
+      "L10_xgboost": 0.9981950751255068
+    },
+    "L9_tweedie_lgbm": {
+      "L7_lgbm_v2": 0.9977660875928893,
+      "L8_catboost": 0.9970615387859493,
+      "L9_tweedie_lgbm": 0.9999999999999998,
+      "L10_xgboost": 0.9974990780952738
+    },
+    "L10_xgboost": {
+      "L7_lgbm_v2": 0.9989841185162052,
+      "L8_catboost": 0.9981950751255069,
+      "L9_tweedie_lgbm": 0.9974990780952739,
+      "L10_xgboost": 1.0
+    }
+  },
+  "submissions": {
+    "E4_avg_l7_l8_l10": "artifacts/submissions/E4_avg_l7_l8_l10__log1p_zindi.csv",
+    "E5_avg_all4": "artifacts/submissions/E5_avg_all4__log1p_zindi.csv",
+    "E6_weighted_all4": "artifacts/submissions/E6_weighted_all4__log1p_zindi.csv",
+    "E7_heavy_l7": "artifacts/submissions/E7_heavy_l7__log1p_zindi.csv"
+  }
+}
