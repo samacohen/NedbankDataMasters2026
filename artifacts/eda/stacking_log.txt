@@ -8,3 +8,65 @@ Phase 6 — Stacked ensemble with Ridge meta-learner
 Base 1 — LightGBM L2 on log1p target
 ======================================================================
     [lgbm] fold 1: best_iter=473, oof_rmsle=0.38551
+    [lgbm] fold 2: best_iter=507, oof_rmsle=0.37769
+    [lgbm] fold 3: best_iter=333, oof_rmsle=0.38123
+    [lgbm] fold 4: best_iter=338, oof_rmsle=0.39078
+    [lgbm] fold 5: best_iter=415, oof_rmsle=0.35419
+  total OOF RMSLE: 0.37809  [48s]
+
+======================================================================
+Base 2 — CatBoost L2 on log1p target
+======================================================================
+    [catboost] fold 1: best_iter=521, oof_rmsle=0.38965
+    [catboost] fold 2: best_iter=1068, oof_rmsle=0.37674
+    [catboost] fold 3: best_iter=396, oof_rmsle=0.38651
+    [catboost] fold 4: best_iter=644, oof_rmsle=0.39193
+    [catboost] fold 5: best_iter=625, oof_rmsle=0.35235
+  total OOF RMSLE: 0.37971  [28s]
+
+======================================================================
+Base 3 — XGBoost L2 on log1p target
+======================================================================
+    [xgb] fold 1: best_iter=145, oof_rmsle=0.38516
+    [xgb] fold 2: best_iter=359, oof_rmsle=0.37784
+    [xgb] fold 3: best_iter=180, oof_rmsle=0.38068
+    [xgb] fold 4: best_iter=210, oof_rmsle=0.39191
+    [xgb] fold 5: best_iter=378, oof_rmsle=0.35316
+  total OOF RMSLE: 0.37798  [38s]
+
+======================================================================
+Base 4 — Tweedie LGBM (raw target)
+======================================================================
+    [tweedie] fold 1: best_iter=423, oof_rmsle=0.39363
+    [tweedie] fold 2: best_iter=508, oof_rmsle=0.38512
+    [tweedie] fold 3: best_iter=285, oof_rmsle=0.40578
+    [tweedie] fold 4: best_iter=256, oof_rmsle=0.40151
+    [tweedie] fold 5: best_iter=450, oof_rmsle=0.36940
+  total OOF RMSLE: 0.39130  [31s]
+
+======================================================================
+Meta — Ridge on log1p(OOF) → log1p(target)
+======================================================================
+  Ridge alpha (CV-selected): 56.2341
+  Ridge intercept          : -0.04494
+  Ridge coefficients       : lgbm=0.2760, cb=0.2808, xgb=0.2964, tweedie=0.1549
+  (sum of coefs = 1.0082; close to 1.0 means similar to plain averaging)
+  Meta OOF RMSLE           : 0.37578
+  simple avg 3-way (no Tweedie) RMSLE: 0.37574
+  simple avg 4-way RMSLE              : 0.37713
+  best single OOF (LGBM)              : 0.37809
+
+  test pred stats: min=2.44 max=1039.09 mean=138.21 median=101.11
+  ✓ E8_stacked: wrote E8_stacked__raw_local.csv + E8_stacked__log1p_zindi.csv
+    pred stats: min=2.44 max=1039.09 mean=138.21 median=101.11
+
+======================================================================
+Phase 6 stacking summary
+======================================================================
+  Meta OOF RMSLE        : 0.37578
+  Simple avg 3-way OOF  : 0.37574
+  Best single (LGBM)    : 0.37809
+  Projected public LB   : ~0.3808  (assuming OOF→LB gap similar to L7)
+  Top 25 cutoff         : 0.379
+
+  Sam: upload artifacts/submissions/E8_stacked__log1p_zindi.csv

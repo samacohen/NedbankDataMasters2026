@@ -1,0 +1,24 @@
+{
+  "n_folds": 5,
+  "base_oof_rmsle": {
+    "lgbm": 0.3780899153041737,
+    "catboost": 0.3797142662368006,
+    "xgboost": 0.3779816319275672,
+    "tweedie": 0.39130035021108517
+  },
+  "ridge_alpha": 56.23413251903491,
+  "ridge_intercept": -0.04494309230071725,
+  "ridge_coef": {
+    "lgbm": 0.27601034473849856,
+    "cb": 0.28084156146124956,
+    "xgb": 0.2964433085147184,
+    "tweedie": 0.15490286721548252
+  },
+  "meta_oof_rmsle": 0.37577992617723044,
+  "simple_avg_3way_rmsle": 0.37574251799750624,
+  "simple_avg_4way_rmsle": 0.377134947594132,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/E8_stacked__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/E8_stacked__log1p_zindi.csv"
+  }
+}

@@ -1,0 +1,44 @@
+
+======================================================================
+Phase 3d — Feature enrichment v3 (shape, day-patterns, time-since, streaks)
+======================================================================
+
+======================================================================
+Enriching synthetic (cutoff 2015-07-31)
+======================================================================
+    [SHAPE] monthly count distribution shape
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/scipy/stats/_stats_py.py:1350: RuntimeWarning: invalid value encountered in divide
+  nval = ((n - 1.0) * n)**0.5 / (n - 2.0) * m3 / m2**1.5
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/scipy/stats/_stats_py.py:1458: RuntimeWarning: invalid value encountered in divide
+  nval = 1.0/(n-2)/(n-3) * ((n**2-1.0)*m4/m2**2.0 - 3*(n-1)**2.0)
+    [DOW] day-of-week patterns
+    [DOM] day-of-month patterns
+    [TIMESINCE] time-since-last-large signals
+    [STREAK] activity streaks
+    [TYPEMIX] type-mix dynamics
+    [ACCEL] acceleration features
+    [QUANTILE] population quantile-position features
+    [INT3] 3-way interactions
+    [V3] 54 new features (incl. 10 3-way interactions)
+  → saved /home/sam/Code/jobs/nedbank/artifacts/features/synthetic_features_v3.parquet  shape=(11944, 518)
+     54 new features added
+
+======================================================================
+Enriching real (cutoff 2015-10-31)
+======================================================================
+    [SHAPE] monthly count distribution shape
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/scipy/stats/_stats_py.py:1350: RuntimeWarning: invalid value encountered in divide
+  nval = ((n - 1.0) * n)**0.5 / (n - 2.0) * m3 / m2**1.5
+/home/sam/Code/jobs/nedbank/.venv/lib/python3.11/site-packages/scipy/stats/_stats_py.py:1458: RuntimeWarning: invalid value encountered in divide
+  nval = 1.0/(n-2)/(n-3) * ((n**2-1.0)*m4/m2**2.0 - 3*(n-1)**2.0)
+    [DOW] day-of-week patterns
+    [DOM] day-of-month patterns
+    [TIMESINCE] time-since-last-large signals
+    [STREAK] activity streaks
+    [TYPEMIX] type-mix dynamics
+    [ACCEL] acceleration features
+    [QUANTILE] population quantile-position features
+    [INT3] 3-way interactions
+    [V3] 54 new features (incl. 10 3-way interactions)
+  → saved /home/sam/Code/jobs/nedbank/artifacts/features/real_features_v3.parquet  shape=(11944, 518)
+     54 new features added
