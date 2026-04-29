@@ -7,3 +7,28 @@ Phase 4m — XGBoost on v2 features
 ======================================================================
 Stage 1 — best_iter via 80/20 split
 ======================================================================
+  best_iter=268, val_rmsle=0.38079
+  vs L7 sentinel (0.37637): -0.00442
+
+======================================================================
+Stage 2 — multi-seed bagging on FULL train (5 seeds)
+======================================================================
+  seed=0  in-bag val rmsle=0.22225
+  seed=1  in-bag val rmsle=0.22430
+  seed=2  in-bag val rmsle=0.22220
+  seed=3  in-bag val rmsle=0.22380
+  seed=4  in-bag val rmsle=0.22116
+
+  averaged in-bag val rmsle: 0.22181
+  averaged test pred: min=2.14 max=1088.03 mean=138.35 median=100.52
+  ✓ L13_xgboost_v3: wrote L13_xgboost_v3__raw_local.csv + L13_xgboost_v3__log1p_zindi.csv
+    pred stats: min=2.14 max=1088.03 mean=138.35 median=100.52
+
+======================================================================
+Phase 4m summary
+======================================================================
+  best_iter            : 268
+  sentinel val RMSLE   : 0.38079
+  averaged val RMSLE   : 0.22181
+
+  Sam: upload artifacts/submissions/L13_xgboost_v3__log1p_zindi.csv
