@@ -1,0 +1,24 @@
+{
+  "n_features": 466,
+  "lgbm_mw": {
+    "best_iter": 439,
+    "sentinel_val_rmsle": 0.38484239657683833,
+    "bagged_val_rmsle": 0.32430820969854357,
+    "arp_importance_pct": 0.5475562349131161
+  },
+  "catboost_mw": {
+    "best_iter": 1155,
+    "sentinel_val_rmsle": 0.3849724340753861,
+    "bagged_val_rmsle": 0.3114326645849126,
+    "arp_importance_pct": 2.439897656003102
+  },
+  "xgboost_mw": {
+    "best_iter": 259,
+    "sentinel_val_rmsle": 0.387411894740963,
+    "bagged_val_rmsle": 0.29727745614299833,
+    "arp_importance_pct": 0.13414140226995058
+  },
+  "corr_L14arp_lgbm_mw_vs_L14_lgbm_mw": 0.9991105662865994,
+  "corr_L16arp_catboost_mw_vs_L16_catboost_mw": 0.9996413721965642,
+  "corr_L17arp_xgboost_mw_vs_L17_xgboost_mw": 0.999797404590505
+}

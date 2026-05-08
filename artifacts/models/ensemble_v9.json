@@ -1,0 +1,62 @@
+{
+  "E50_median_7": {
+    "mean": 139.1888115443276,
+    "median": 101.80913187958336,
+    "min": 1.917530066413616,
+    "max": 1889.649224226688,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E50_median_7__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E50_median_7__log1p_zindi.csv"
+    }
+  },
+  "E51_trimmed_mean_7": {
+    "mean": 139.18295205716018,
+    "median": 101.99106914145041,
+    "min": 1.9838569624948144,
+    "max": 1808.1156887135105,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E51_trimmed_mean_7__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E51_trimmed_mean_7__log1p_zindi.csv"
+    }
+  },
+  "E52_rank_avg_7": {
+    "mean": 139.050326546306,
+    "median": 102.39060681284695,
+    "min": 2.063076246475479,
+    "max": 1263.5007785402524,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E52_rank_avg_7__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E52_rank_avg_7__log1p_zindi.csv"
+    }
+  },
+  "E53_e27_blend_median": {
+    "mean": 139.28074353927227,
+    "median": 101.9220176041565,
+    "min": 2.0233560448654995,
+    "max": 1772.999420133132,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E53_e27_blend_median__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E53_e27_blend_median__log1p_zindi.csv"
+    }
+  },
+  "E54_median_8_with_et": {
+    "mean": 138.93641598715433,
+    "median": 101.82360251465781,
+    "min": 1.853518131694662,
+    "max": 1442.7151926742354,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E54_median_8_with_et__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E54_median_8_with_et__log1p_zindi.csv"
+    }
+  },
+  "E55_log_median_7": {
+    "mean": 139.1888115443276,
+    "median": 101.80913187958339,
+    "min": 1.917530066413616,
+    "max": 1889.6492242266872,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E55_log_median_7__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E55_log_median_7__log1p_zindi.csv"
+    }
+  }
+}

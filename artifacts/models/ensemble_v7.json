@@ -1,0 +1,42 @@
+{
+  "E30_arp_5pct": {
+    "mean": 139.67261471976659,
+    "median": 102.15017950945429,
+    "min": 1.965274533849063,
+    "max": 1856.6707006596582,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E30_arp_5pct__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E30_arp_5pct__log1p_zindi.csv"
+    }
+  },
+  "E31_arp_10pct": {
+    "mean": 140.02508647385608,
+    "median": 102.2282268766775,
+    "min": 1.8618390320675335,
+    "max": 1990.334754369137,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E31_arp_10pct__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E31_arp_10pct__log1p_zindi.csv"
+    }
+  },
+  "E32_arp_20pct": {
+    "mean": 140.73002998203498,
+    "median": 102.98089501314088,
+    "min": 1.654968028504474,
+    "max": 2257.6628617880947,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E32_arp_20pct__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E32_arp_20pct__log1p_zindi.csv"
+    }
+  },
+  "E33_e27_plus_arp5pct": {
+    "mean": 139.6726147197666,
+    "median": 102.15017950945428,
+    "min": 1.9652745338490631,
+    "max": 1856.670700659658,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E33_e27_plus_arp5pct__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E33_e27_plus_arp5pct__log1p_zindi.csv"
+    }
+  }
+}

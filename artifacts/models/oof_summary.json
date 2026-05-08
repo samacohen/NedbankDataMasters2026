@@ -1,0 +1,17 @@
+{
+  "per_model_oof_rmsle": {
+    "L7_lgbm_v2": 0.3802135890076927,
+    "L8_catboost": 0.38232730939833676,
+    "L10_xgboost": 0.3816374794210731,
+    "L14_lgbm_mw": 0.3755725486574326,
+    "L16_catboost_mw": 0.3743837927886688,
+    "L17_xgboost_mw": 0.37620444401722497,
+    "L18_mlp_mw": 0.4334277541802841
+  },
+  "ensemble_oof_rmsle": {
+    "E27_balanced_w_mlp": 0.3730767779916571,
+    "E22_v2_mw_balanced": 0.372053119314968
+  },
+  "n_full_oof_customers": 8355,
+  "total_runtime_min": 11.827532354990641
+}

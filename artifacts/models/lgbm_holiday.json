@@ -1,0 +1,13 @@
+{
+  "n_features": 475,
+  "n_holiday_features_added": 10,
+  "best_iter_sentinel": 450,
+  "sentinel_val_rmsle": 0.3855385418742929,
+  "averaged_val_rmsle": 0.3233210484276768,
+  "holiday_pct_of_importance": 0.06947059549934502,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L26_lgbm_holiday__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L26_lgbm_holiday__log1p_zindi.csv"
+  },
+  "runtime_min": 1.3047855178515115
+}

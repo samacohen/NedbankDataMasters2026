@@ -1,0 +1,86 @@
+{
+  "configs": {
+    "A_deep_fast": {
+      "config_name": "A_deep_fast",
+      "params": {
+        "objective": "regression",
+        "metric": "rmse",
+        "learning_rate": 0.05,
+        "num_leaves": 127,
+        "max_depth": 10,
+        "min_child_samples": 10,
+        "feature_fraction": 0.7,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 5,
+        "lambda_l1": 0.5,
+        "lambda_l2": 0.5,
+        "verbose": -1
+      },
+      "best_iter_sentinel": 77,
+      "sentinel_val_rmsle": 0.3890757868756596,
+      "averaged_val_rmsle": 0.28805989267999305,
+      "n_seeds": 5,
+      "submission_files": {
+        "raw_local": "artifacts/submissions/L20A_lgbm_deep_fast__raw_local.csv",
+        "log1p_zindi": "artifacts/submissions/L20A_lgbm_deep_fast__log1p_zindi.csv"
+      }
+    },
+    "B_shallow_slow": {
+      "config_name": "B_shallow_slow",
+      "params": {
+        "objective": "regression",
+        "metric": "rmse",
+        "learning_rate": 0.005,
+        "num_leaves": 15,
+        "max_depth": 4,
+        "min_child_samples": 100,
+        "feature_fraction": 0.95,
+        "bagging_fraction": 0.95,
+        "bagging_freq": 5,
+        "lambda_l1": 0.0,
+        "lambda_l2": 0.0,
+        "verbose": -1
+      },
+      "best_iter_sentinel": 2205,
+      "sentinel_val_rmsle": 0.3866399556901993,
+      "averaged_val_rmsle": 0.35298882196864767,
+      "n_seeds": 5,
+      "submission_files": {
+        "raw_local": "artifacts/submissions/L20B_lgbm_shallow_slow__raw_local.csv",
+        "log1p_zindi": "artifacts/submissions/L20B_lgbm_shallow_slow__log1p_zindi.csv"
+      }
+    },
+    "C_dart": {
+      "config_name": "C_dart",
+      "params": {
+        "objective": "regression",
+        "metric": "rmse",
+        "boosting_type": "dart",
+        "learning_rate": 0.02,
+        "num_leaves": 31,
+        "max_depth": -1,
+        "min_child_samples": 30,
+        "feature_fraction": 0.9,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 5,
+        "drop_rate": 0.1,
+        "skip_drop": 0.5,
+        "lambda_l1": 0.1,
+        "lambda_l2": 0.1,
+        "verbose": -1
+      },
+      "best_iter_sentinel": 2000,
+      "sentinel_val_rmsle": 0.4190302979988698,
+      "averaged_val_rmsle": 0.3406818123227567,
+      "n_seeds": 5,
+      "submission_files": {
+        "raw_local": "artifacts/submissions/L20C_lgbm_dart__raw_local.csv",
+        "log1p_zindi": "artifacts/submissions/L20C_lgbm_dart__log1p_zindi.csv"
+      }
+    }
+  },
+  "bag_avg_submission": {
+    "raw_local": "artifacts/submissions/L20_avg_diverse__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L20_avg_diverse__log1p_zindi.csv"
+  }
+}

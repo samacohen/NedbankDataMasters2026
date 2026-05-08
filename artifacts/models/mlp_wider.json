@@ -1,0 +1,23 @@
+{
+  "params": {
+    "hidden_layer_sizes": "(512, 256, 128)",
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": "0.005",
+    "batch_size": "256",
+    "learning_rate_init": "0.001",
+    "max_iter": "200",
+    "early_stopping": "True",
+    "validation_fraction": "0.15",
+    "n_iter_no_change": "20",
+    "tol": "1e-05",
+    "verbose": "False"
+  },
+  "averaged_val_rmsle": 0.3589372361620714,
+  "n_features": 465,
+  "n_seeds": 5,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L23_mlp_wider__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L23_mlp_wider__log1p_zindi.csv"
+  }
+}

@@ -1,0 +1,22 @@
+# Pinned library versions used to produce the 12th-place submission
+# (E111_full_arp, public LB 0.37797).
+#
+# Re-running the notebook with these exact versions produces byte-identical
+# outputs (verified end-to-end). Minor version drift may produce tiny
+# floating-point differences in CatBoost and MLP outputs (multi-thread
+# reduction order is library-version-dependent), but the submission-level
+# RMSLE impact is < 1e-13 — Zindi score remains identical to 9 decimals.
+
+# Python 3.11.13
+
+lightgbm==4.6.0
+catboost==1.2.10
+xgboost==3.2.0
+scikit-learn==1.8.0
+pandas==3.0.2
+numpy==2.4.4
+
+# Notebook execution (only required if running via `jupyter nbconvert`)
+nbformat==5.10.4
+ipykernel
+jupyter

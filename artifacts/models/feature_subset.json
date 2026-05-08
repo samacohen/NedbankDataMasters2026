@@ -1,0 +1,15 @@
+{
+  "L27_demo_fin": {
+    "n_features": 222,
+    "sentinel_val_rmsle": 0.6452421711307297,
+    "bagged_val_rmsle": 0.33213649635366643,
+    "best_iter": 12000
+  },
+  "L28_txn_only": {
+    "n_features": 245,
+    "sentinel_val_rmsle": 0.3887666307951892,
+    "bagged_val_rmsle": 0.3244139248461875,
+    "best_iter": 519
+  },
+  "runtime_min": 6.836571915944417
+}

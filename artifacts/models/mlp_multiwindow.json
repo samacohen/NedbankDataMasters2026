@@ -1,0 +1,25 @@
+{
+  "params": {
+    "hidden_layer_sizes": "(256, 128)",
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": "0.001",
+    "batch_size": "256",
+    "learning_rate_init": "0.001",
+    "max_iter": "200",
+    "early_stopping": "True",
+    "validation_fraction": "0.15",
+    "n_iter_no_change": "20",
+    "tol": "1e-05",
+    "verbose": "False"
+  },
+  "averaged_in_bag_val_rmsle_2015_10": 0.34587265125841,
+  "n_features": 465,
+  "n_seeds_bag": 5,
+  "stacked_train_rows": 42659,
+  "preprocessing": "QuantileTransformer(output_distribution='normal', n_quantiles=1000)",
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L18_mlp_mw__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L18_mlp_mw__log1p_zindi.csv"
+  }
+}

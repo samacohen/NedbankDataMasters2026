@@ -1,0 +1,33 @@
+{
+  "n_features": 466,
+  "q1": {
+    "best_iter": 1079,
+    "sentinel_val_rmsle": 0.3538659790815251,
+    "bagged_val_rmsle": 0.2657714561485147,
+    "test_pred_mean": 47.06124516081933,
+    "test_pred_max": 680.4581262982546,
+    "arp_importance_pct": 0.3077141101027183
+  },
+  "q2": {
+    "best_iter": 476,
+    "sentinel_val_rmsle": 0.4188272489350469,
+    "bagged_val_rmsle": 0.3539009427400275,
+    "test_pred_mean": 44.400444075401936,
+    "test_pred_max": 569.204206198263,
+    "arp_importance_pct": 0.573883988352289
+  },
+  "q3": {
+    "best_iter": 477,
+    "sentinel_val_rmsle": 0.45591346138333766,
+    "bagged_val_rmsle": 0.387647470118761,
+    "test_pred_mean": 45.72281172645504,
+    "test_pred_max": 548.115655013056,
+    "arp_importance_pct": 0.9669783263572626
+  },
+  "sum_sentinel_val_rmsle": 0.28923727449926023,
+  "test_pred_sum_mean": 137.1845009626763,
+  "test_pred_sum_max": 1797.7779875095734,
+  "pearson_vs_l14arp": 0.9985616260371298,
+  "pearson_vs_e111": 0.9963323272038589,
+  "pearson_vs_e27": 0.9964620584432532
+}

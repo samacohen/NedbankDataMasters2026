@@ -1,0 +1,32 @@
+{
+  "E36_e27_plus_et5": {
+    "mean": 139.2463532424588,
+    "median": 101.91077862216768,
+    "min": 2.0359076559342775,
+    "max": 1684.0939598776354,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E36_e27_plus_et5__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E36_e27_plus_et5__log1p_zindi.csv"
+    }
+  },
+  "E37_e27_plus_et10": {
+    "mean": 139.17256351924047,
+    "median": 101.94875526441629,
+    "min": 2.003105276237962,
+    "max": 1645.1812728050916,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E37_e27_plus_et10__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E37_e27_plus_et10__log1p_zindi.csv"
+    }
+  },
+  "E38_balanced_8way": {
+    "mean": 139.0685075864101,
+    "median": 101.8086841147838,
+    "min": 2.0333324570033087,
+    "max": 1561.0422446625284,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E38_balanced_8way__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E38_balanced_8way__log1p_zindi.csv"
+    }
+  }
+}

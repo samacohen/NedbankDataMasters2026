@@ -1,0 +1,32 @@
+{
+  "E27_balanced_w_mlp": {
+    "mean": 139.32014296567715,
+    "median": 101.91746533158818,
+    "min": 2.068710035630593,
+    "max": 1723.0066469501792,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E27_balanced_w_mlp__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E27_balanced_w_mlp__log1p_zindi.csv"
+    }
+  },
+  "E28_avg_7way": {
+    "mean": 139.46879429829193,
+    "median": 102.01743370362323,
+    "min": 2.025528348822955,
+    "max": 1843.205258582412,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E28_avg_7way__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E28_avg_7way__log1p_zindi.csv"
+    }
+  },
+  "E29_e22_plus_mlp10": {
+    "mean": 139.29164490671852,
+    "median": 102.00525366088418,
+    "min": 2.0420165570641973,
+    "max": 1814.3602480740328,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E29_e22_plus_mlp10__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E29_e22_plus_mlp10__log1p_zindi.csv"
+    }
+  }
+}

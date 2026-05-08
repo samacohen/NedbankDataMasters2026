@@ -1,0 +1,72 @@
+{
+  "E20_avg_6way": {
+    "mean": 138.87829632638048,
+    "median": 101.818026085089,
+    "min": 2.04808476250488,
+    "max": 1747.0552235544808,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E20_avg_6way__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E20_avg_6way__log1p_zindi.csv"
+    }
+  },
+  "E21_avg_5way": {
+    "mean": 138.7349903743983,
+    "median": 101.75855813376243,
+    "min": 2.1218895754947473,
+    "max": 1513.134871781002,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E21_avg_5way__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E21_avg_5way__log1p_zindi.csv"
+    }
+  },
+  "E22_v2_mw_balanced": {
+    "mean": 138.87829632638048,
+    "median": 101.818026085089,
+    "min": 2.04808476250488,
+    "max": 1747.0552235544808,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E22_v2_mw_balanced__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E22_v2_mw_balanced__log1p_zindi.csv"
+    }
+  },
+  "E23_weighted_strong": {
+    "mean": 138.87688527861573,
+    "median": 101.80231911832023,
+    "min": 2.032845728422205,
+    "max": 1741.4668926901118,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E23_weighted_strong__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E23_weighted_strong__log1p_zindi.csv"
+    }
+  },
+  "E24_geo_6way": {
+    "mean": 138.68524024428072,
+    "median": 101.80843729235528,
+    "min": 2.030929075189599,
+    "max": 1499.6926239419859,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E24_geo_6way__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E24_geo_6way__log1p_zindi.csv"
+    }
+  },
+  "E25_geo_v2_mw_balanced": {
+    "mean": 138.736619977641,
+    "median": 101.8166923727751,
+    "min": 2.036919457911404,
+    "max": 1517.7865707886529,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E25_geo_v2_mw_balanced__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E25_geo_v2_mw_balanced__log1p_zindi.csv"
+    }
+  },
+  "E26_e11_w_l14_l16_avg": {
+    "mean": 138.50705412883028,
+    "median": 101.31716261294211,
+    "min": 2.198991843060556,
+    "max": 1194.8289167967803,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E26_e11_w_l14_l16_avg__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E26_e11_w_l14_l16_avg__log1p_zindi.csv"
+    }
+  }
+}

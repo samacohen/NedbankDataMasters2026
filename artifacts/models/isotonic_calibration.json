@@ -1,0 +1,23 @@
+{
+  "raw_oof_rmsle": 0.3730767779916571,
+  "calibrated_oof_rmsle_e27_only": 0.3682021238907029,
+  "calibrated_oof_rmsle_per_cluster": 0.3666818968344695,
+  "expected_improvement_e27": 0.004874654100954223,
+  "expected_improvement_per_cluster": 0.006394881157187615,
+  "calibration_map_sample": {
+    "10": 9.996686224937095,
+    "50": 50.25937444704583,
+    "100": 96.80543507968223,
+    "150": 151.75817217346338,
+    "200": 204.16211318829866,
+    "300": 299.78003473024467,
+    "500": 503.08795782983947,
+    "800": 779.739987882281
+  },
+  "submissions": {
+    "E70_isotonic_e27": "artifacts/submissions/E70_isotonic_e27__log1p_zindi.csv",
+    "E71_isotonic_v2only": "artifacts/submissions/E71_isotonic_v2only__log1p_zindi.csv",
+    "E72_isotonic_mwonly": "artifacts/submissions/E72_isotonic_mwonly__log1p_zindi.csv",
+    "E73_isotonic_per_cluster": "artifacts/submissions/E73_isotonic_per_cluster__log1p_zindi.csv"
+  }
+}

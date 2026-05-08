@@ -1,0 +1,22 @@
+{
+  "E40_l21_in_v2_cluster": {
+    "mean": 139.26573857366927,
+    "median": 102.03876824088553,
+    "min": 1.9489201104331209,
+    "max": 1730.8987144470236,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E40_l21_in_v2_cluster__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E40_l21_in_v2_cluster__log1p_zindi.csv"
+    }
+  },
+  "E41_l21_in_v2_arp_in_mw": {
+    "mean": 139.8666261490178,
+    "median": 102.1202412277083,
+    "min": 1.7722762876354081,
+    "max": 1914.0877937234184,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E41_l21_in_v2_arp_in_mw__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E41_l21_in_v2_arp_in_mw__log1p_zindi.csv"
+    }
+  }
+}

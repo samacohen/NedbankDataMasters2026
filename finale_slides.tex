@@ -1,0 +1,463 @@
+% Nedbank N*ovation Finale 2026 — walkthrough deck
+% Sam Cohen — 9 May 2026
+% Compile: pdflatex finale_slides.tex (run twice for refs)
+
+\documentclass[aspectratio=169,11pt]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc,decorations.pathreplacing}
+\usepackage{booktabs}
+\usepackage{array}
+
+\definecolor{primary}{HTML}{134E4A}
+\definecolor{primary2}{HTML}{0F766E}
+\definecolor{accent}{HTML}{B45309}
+\definecolor{textcol}{HTML}{0F172A}
+\definecolor{muted}{HTML}{64748B}
+\definecolor{light}{HTML}{F1F5F9}
+\definecolor{lighter}{HTML}{F8FAFC}
+\definecolor{divider}{HTML}{E2E8F0}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=textcol}
+\setbeamercolor{title}{fg=primary}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamercolor{frametitle}{fg=primary}
+
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \vspace{0.4em}
+  \hspace{0.05\paperwidth}\insertframetitle\par
+  \vspace{0.1em}
+  \hspace{0.05\paperwidth}\textcolor{accent}{\rule{0.05\paperwidth}{1.4pt}}
+  \vspace{0.15em}
+}
+
+\setbeamertemplate{footline}{%
+  \vspace{0.25em}
+  \hspace{0.05\paperwidth}\textcolor{muted}{\fontsize{6.5}{8}\selectfont Sam Cohen \;\textbar\; Nedbank N*ovation Finale 2026}\hfill
+  \textcolor{muted}{\fontsize{6.5}{8}\selectfont \insertframenumber\,/\,\inserttotalframenumber}\hspace{0.05\paperwidth}
+  \vspace{0.25em}
+}
+
+\setbeamersize{text margin left=0.05\paperwidth, text margin right=0.05\paperwidth}
+
+\newcommand{\chiplight}[1]{\colorbox{light}{\textcolor{textcol}{\hspace{0.45em}\strut #1\hspace{0.45em}}}}
+
+\tikzset{
+  flowbox/.style={draw=primary, line width=0.7pt, fill=lighter, rounded corners=2.5pt,
+                  minimum height=0.85cm, minimum width=2.7cm, align=center,
+                  font=\scriptsize, inner sep=3pt, text=textcol},
+  flowboxhi/.style={draw=primary, line width=0.7pt, fill=primary, text=white,
+                    rounded corners=2.5pt, minimum height=0.85cm, minimum width=2.7cm,
+                    align=center, font=\scriptsize, inner sep=3pt},
+  flowboxacc/.style={draw=accent, line width=0.7pt, fill=accent, text=white,
+                     rounded corners=2.5pt, minimum height=0.85cm, minimum width=2.7cm,
+                     align=center, font=\scriptsize, inner sep=3pt},
+  arrow/.style={-Stealth, line width=0.8pt, primary},
+}
+
+\begin{document}
+
+% ===================================================================
+% Slide 1 — Title
+% ===================================================================
+\begin{frame}[plain]
+  \vspace{1.6cm}
+  \hspace{0.05\paperwidth}\textcolor{accent}{\rule{0.07\paperwidth}{2.2pt}}\par
+  \vspace{0.3cm}
+  \hspace{0.05\paperwidth}{\Huge\bfseries\textcolor{primary}{Nedbank Transaction}}\par
+  \vspace{0.05cm}
+  \hspace{0.05\paperwidth}{\Huge\bfseries\textcolor{primary}{Volume Forecasting}}\par
+  \vspace{0.55cm}
+  \hspace{0.05\paperwidth}{\Large\textcolor{textcol}{Finale walkthrough \;\textbar\; 9 May 2026}}\par
+  \vspace{2.0cm}
+  \hspace{0.05\paperwidth}{\Large\textbf{\textcolor{textcol}{Sam Cohen}}}\par
+  \vspace{0.18cm}
+  \hspace{0.05\paperwidth}{\small\textcolor{muted}{N*ovation Data \& Analytics Masters Challenge}}\par
+\end{frame}
+
+% ===================================================================
+% Slide 2 — The Problem
+% ===================================================================
+\begin{frame}{The problem}
+\vspace{0.15cm}
+
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.55\textwidth}
+\begin{tikzpicture}
+  \node[draw=primary, line width=0.7pt, fill=lighter, rounded corners=3pt,
+        inner sep=9pt, text width=\textwidth-18pt, align=left, font=\small] {%
+    {\bfseries\color{primary}\large What we're predicting}\\[0.4em]
+    For each customer, the \textbf{count of transactions} they will make over the \textbf{next 3 months} ---
+    the window \textbf{November 2015 -- January 2016}.\\[0.5em]
+    {\bfseries\color{primary}Metric}\\[0.25em]
+    \textbf{RMSLE} (Root Mean Squared Logarithmic Error). Penalises relative error: under-predicting a 1{,}000-txn customer by 200 is roughly equivalent to under-predicting a 10-txn customer by 2.
+  };
+\end{tikzpicture}
+\end{column}
+
+\begin{column}{0.42\textwidth}
+\begin{tikzpicture}
+  \node[draw=primary, line width=1.0pt, fill=primary!8, rounded corners=3pt,
+        inner sep=9pt, text width=\textwidth-18pt, align=left, font=\small] {%
+    {\bfseries\color{primary}\large Customers}\\[0.5em]
+    \begin{tabular}{@{}lr@{}}
+      Train (have labels)   & \textbf{8{,}360} \\[0.2em]
+      Test (predict)        & \textbf{3{,}584} \\[0.2em]
+      \midrule
+      \bfseries Total       & \bfseries 11{,}944 \\
+    \end{tabular}\\[0.5em]
+    {\scriptsize\color{muted} Train and test customer sets are \textbf{disjoint} --- no customer in both.}
+  };
+\end{tikzpicture}
+
+\vspace{0.5em}
+\begin{tikzpicture}
+  \node[draw=accent, line width=0.7pt, fill=accent!10, rounded corners=2pt,
+        inner sep=7pt, text width=\textwidth-14pt, align=left, font=\scriptsize] {%
+    \textbf{\color{accent}Why this matters:} per-customer transaction-volume forecasts support capacity planning --- call-centre staffing, branch resourcing, and processing infrastructure.
+  };
+\end{tikzpicture}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ===================================================================
+% Slide 3 — The Data
+% ===================================================================
+\begin{frame}{The data --- 5 input files}
+\vspace{0.1cm}
+
+\renewcommand{\arraystretch}{1.1}
+\begin{center}
+\scalebox{0.86}{%
+\begin{tabular}{@{}>{\bfseries\color{primary}}lcr l@{}}
+\toprule
+\bfseries\color{primary}File & \bfseries\color{primary}Cols & \bfseries\color{primary}Rows & \bfseries\color{primary}What's inside \\
+\midrule
+Train.csv     & 2  & 8{,}360            & UniqueID + target (\texttt{next\_3m\_txn\_count}) \\
+Test.csv      & 1  & 3{,}584            & UniqueID only --- we predict the target \\
+demographics  & 17 & 11{,}944           & Static: BirthDate, Gender, Income, ClientType, Industry, City\dots \\
+financials    & 6  & $\sim$30k          & Per-product per-month: NII, NIR. Product $\in$ \{Trans., Mortgage, Invest.\} \\
+transactions  & 9  & \textbf{$\sim$18M} & Date, Amount, Type, Batch, Balance, Debit/Credit, Reversal --- \emph{most signal here} \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\vspace{0.7em}
+\begin{center}
+\begin{tikzpicture}
+  \node[draw=primary, line width=0.6pt, fill=lighter, rounded corners=2pt,
+        inner sep=7pt, text width=0.92\textwidth, align=left, font=\fontsize{8}{10}\selectfont] {%
+    \textbf{\color{primary}Missing data \& data quality.} Missing numerics imputed to 0 with a \texttt{*\_missing} flag; absent transactions treated as signal, not noise; rare categorical levels collapsed to ``OTHER''. Customers with zero pre-cutoff history filtered out. Implausible BirthDates (ages $>$100) capped and flagged. Identifiers (\texttt{AccountID}, raw \texttt{BirthDate}) dropped before training.
+  };
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+% ===================================================================
+% Slide 4 — Feature engineering v1
+% ===================================================================
+\begin{frame}{Feature engineering --- v1: 397 features per customer}
+\vspace{0.2cm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\scalebox{0.82}{%
+\begin{tabular}{@{}>{\bfseries\color{primary}}lrl@{}}
+\toprule
+\bfseries\color{primary}Group & \bfseries\color{primary}Count & \bfseries\color{primary}What it captures \\
+\midrule
+Transaction aggregates       & $\sim$50  & Counts / sums / means / std / min / max over \{1m, 2m, 3m, 6m, 12m, all\} \\
+Debit \,/\, credit splits    & $\sim$30  & Same as above, split by direction + ratios \\
+Per-month series             & 24        & Counts \& amounts for each of the last 12 months \\
+Trend dynamics               & $\sim$10  & Slopes, monthly CV, active months, days since first \,/\, last txn, tenure \\
+Statement balance            & 6         & Mean \,/\, std \,/\, max \,/\, min \,/\, last \,/\, range \\
+Transaction types            & $\sim$50  & 13 types (deposits, withdrawals, fees, \dots): counts, amounts, entropy \\
+Demographics                 & $\sim$200 & Age + log-income + \textbf{one-hot of every categorical} (one column per level) \\
+Financials                   & $\sim$25  & Per-product NII \,/\, NIR aggregates + has-product flags \\
+Hand-crafted interactions    & 13        & Pairwise combinations with documented hypotheses \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\vspace{0.5em}
+\begin{center}
+{\fontsize{7.5}{9}\selectfont\itshape\color{muted} Demographics is $\sim$200 \emph{separate} columns (one-hot of each level), not one aggregated score. Trees split on individual columns.}
+\end{center}
+\end{frame}
+
+% ===================================================================
+% Slide 5 — Feature engineering v2
+% ===================================================================
+\begin{frame}{Feature engineering --- v2: $+66$ enrichment $\to$ 463 total}
+\vspace{0.15cm}
+
+\begin{center}
+{\fontsize{8}{10}\selectfont\itshape\color{muted}v1 couldn't tell ``30 txns evenly across a month'' from ``30 in the last week''. It also missed batch type, reversals, and active-day patterns.}
+\end{center}
+
+\vspace{0.4em}
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\scalebox{0.82}{%
+\begin{tabular}{@{}>{\bfseries\color{primary}}lrl@{}}
+\toprule
+\bfseries\color{primary}Group & \bfseries\color{primary}Count & \bfseries\color{primary}What it captures \\
+\midrule
+Batch type        & $\sim$32 & 8 batch types $\times$ counts \,/\, amounts $\times$ \{all, 3m, 6m\} \\
+Weekly recency    & $\sim$18 & Counts \,/\, amounts per week, last 1, 2, 4, 8, 12, 26 weeks \\
+Reversals         & $\sim$5  & Per-reversal-type counts (high counts $\to$ fraud-prone signal) \\
+Activity days     & 4        & Active days per 1m / 3m / 6m / 12m (spurts vs.\ steady) \\
+Recency ratios    & 2        & 1m count \,/\, 12m monthly-baseline (acting against own history) \\
+Concentration     & 4        & Dominant + second-most type proportions; last-week-vs-3m mix \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\vspace{0.5em}
+\begin{center}
+{\fontsize{7.5}{9}\selectfont\color{muted}\itshape v3 (kurtosis, skew, 3-way interactions) was tested and discarded --- shape stats unstable for low-activity customers; trees already find interactions via nested splits.}
+\end{center}
+\end{frame}
+
+% ===================================================================
+% Slide 6 — Standard dataset vs multi-window expansion
+% ===================================================================
+\begin{frame}{The training set --- standard 11k rows vs.\ multi-window 42k rows}
+\vspace{0.15cm}
+
+\begin{columns}[T,onlytextwidth]
+
+\begin{column}{0.46\textwidth}
+\begin{tikzpicture}
+  \node[draw=primary, line width=0.7pt, fill=lighter, rounded corners=3pt,
+        inner sep=10pt, text width=\textwidth-20pt, align=left, font=\small] {%
+    {\bfseries\color{primary}\large Standard dataset}\\[0.1em]
+    {\fontsize{8}{10}\selectfont\color{muted} default approach}\\[0.7em]
+    \begin{tabular}{@{}lr@{}}
+      Rows         & \textbf{11{,}944} \\[0.2em]
+      Features     & 463 \\[0.2em]
+      Cutoff date  & 2015-10-31 only \\
+    \end{tabular}\\[0.7em]
+    {\fontsize{7.5}{9.5}\selectfont One row per customer. The model only sees \emph{one} ``predict the next 3 months'' example per customer.}
+  };
+\end{tikzpicture}
+\end{column}
+
+\begin{column}{0.05\textwidth}
+\centering
+\vspace{1.5cm}
+{\Large\color{accent}$\rightarrow$}\\[0.4em]
+{\fontsize{7}{8}\selectfont\color{muted}\itshape stack\\ at 4\\ cutoffs}
+\end{column}
+
+\begin{column}{0.48\textwidth}
+\begin{tikzpicture}
+  \node[draw=primary, line width=1.1pt, fill=primary!8, rounded corners=3pt,
+        inner sep=10pt, text width=\textwidth-20pt, align=left, font=\small] {%
+    {\bfseries\color{primary}\large Multi-window stack}\\[0.1em]
+    {\fontsize{8}{10}\selectfont\color{accent}\bfseries what we built}\\[0.7em]
+    \begin{tabular}{@{}lr@{}}
+      Rows         & \textbf{42{,}659} \;($\sim$4$\times$) \\[0.2em]
+      Features     & 466 (+cutoff\_month, year) \\[0.2em]
+      Cutoff dates & Jan, Apr, Jul, Oct 2015 \\
+    \end{tabular}\\[0.7em]
+    {\fontsize{7.5}{9.5}\selectfont Up to \textbf{4 rows per customer.} Same customer appears at 4 different historical points, each paired with its own 3-month-forward target.}
+  };
+\end{tikzpicture}
+\end{column}
+
+\end{columns}
+
+\vspace{0.7em}
+\begin{center}
+\begin{tikzpicture}
+  \node[draw=accent, line width=0.7pt, fill=accent!10, rounded corners=2pt,
+        inner sep=7pt, text width=0.93\textwidth, align=left, font=\fontsize{8}{10}\selectfont] {%
+    \textbf{\color{accent}How it's built:} apply the same 463-feature recipe at each of 4 historical cutoff dates --- features are computed using only data up to that cutoff. Targets for the 3 earlier cutoffs are counted from raw transactions in the 3-month window after the cutoff. The 2015-10 cutoff uses the actual \texttt{Train.csv} label. Stack everything vertically.
+  };
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+% ===================================================================
+% Slide 7 — Multi-window stack timeline
+% ===================================================================
+\begin{frame}{The multi-window stack --- one customer, four training rows}
+\vspace{0cm}
+
+\begin{center}
+\scalebox{0.86}{%
+\begin{tikzpicture}[font=\scriptsize]
+
+  % Time axis
+  \draw[->, thick, muted] (-0.2,0) -- (12.8,0) node[right, textcol] {\scriptsize time};
+  \foreach \x/\lab in {0.4/2013, 3.6/2014, 6.8/2015, 10.4/2016}
+    \draw[muted] (\x,0.08) -- (\x,-0.08) node[below=1pt, muted] {\scriptsize \lab};
+
+  % History band — represents transaction history available before any cutoff
+  \draw[primary!25, line width=7pt] (0.4,1.55) -- (9.5,1.55);
+  \node[muted, font=\fontsize{6.5}{8}\selectfont, anchor=west] at (0.4,1.95) {\textbf{$\sim$34 months of transaction history --- all customers, features computed up to each cutoff}};
+
+  % 4 cutoffs
+  \draw[primary, line width=1pt] (6.8,0) -- (6.8,0.6);
+  \draw[primary, line width=1pt] (7.7,0) -- (7.7,1.0);
+  \draw[primary, line width=1pt] (8.6,0) -- (8.6,0.6);
+  \draw[primary, line width=1pt] (9.5,0) -- (9.5,1.0);
+  \node[primary, font=\fontsize{6.5}{8}\selectfont\bfseries, anchor=south] at (6.8,0.62) {Jan 15};
+  \node[primary, font=\fontsize{6.5}{8}\selectfont\bfseries, anchor=south] at (7.7,1.02) {Apr 15};
+  \node[primary, font=\fontsize{6.5}{8}\selectfont\bfseries, anchor=south] at (8.6,0.62) {Jul 15};
+  \node[primary, font=\fontsize{6.5}{8}\selectfont\bfseries, anchor=south] at (9.5,1.02) {Oct 15};
+
+  % Target windows — first 3 light, last (real label) more saturated
+  \draw[accent, line width=4pt, opacity=0.55] (6.8,-0.65) -- (7.7,-0.65);
+  \draw[accent, line width=4pt, opacity=0.55] (7.7,-0.65) -- (8.6,-0.65);
+  \draw[accent, line width=4pt, opacity=0.55] (8.6,-0.65) -- (9.5,-0.65);
+  \draw[accent, line width=5pt, opacity=0.95] (9.5,-0.65) -- (10.4,-0.65);
+
+  % Simple labels under each cluster of bars — no brackets, larger font, well separated
+  \node[accent, font=\fontsize{6.5}{8}\selectfont, anchor=north] at (8.15,-0.85) {3 synthetic};
+  \node[accent, font=\fontsize{6.5}{8}\selectfont\bfseries, anchor=north] at (9.95,-0.85) {real label};
+
+  \node[textcol, font=\fontsize{6.5}{8}\selectfont\bfseries, anchor=west] at (-0.2,-0.65) {Target window (3m post-cutoff)};
+
+\end{tikzpicture}}
+\end{center}
+
+\vspace{0.4em}
+\begin{columns}[T,onlytextwidth]
+
+\begin{column}{0.46\textwidth}
+\begin{tikzpicture}
+  \node[draw=primary, line width=0.7pt, fill=lighter, rounded corners=2pt,
+        inner sep=6pt, text width=\textwidth-12pt, align=left, font=\fontsize{7}{8.5}\selectfont] {%
+    \textbf{\color{primary}\fontsize{8}{10}\selectfont One customer $\to$ 4 training rows:}\\[0.3em]
+    \begin{tabular}{@{}l@{\hspace{0.5em}}l@{\hspace{0.5em}}l@{}}
+       (cust, Jan-15) & features @ Jan-31 & target = count(Feb--Apr) \\
+       (cust, Apr-15) & features @ Apr-30 & target = count(May--Jul) \\
+       (cust, Jul-15) & features @ Jul-31 & target = count(Aug--Oct) \\
+       (cust, Oct-15) & features @ Oct-31 & target = \textbf{Train.csv label} \\
+    \end{tabular}\\[0.3em]
+    Apply across all customers $\Rightarrow$ \textbf{42{,}659 rows.}
+  };
+\end{tikzpicture}
+\end{column}
+
+\begin{column}{0.51\textwidth}
+\begin{tikzpicture}
+  \node[draw=accent, line width=0.7pt, fill=accent!10, rounded corners=2pt,
+        inner sep=6pt, text width=\textwidth-12pt, align=left, font=\fontsize{7.5}{9}\selectfont] {%
+    \textbf{\color{accent}Why we did this:} a single-cutoff training set lets the model latch onto cutoff-specific quirks (holiday seasonality, year-end). Multi-window forces ``how features predict the next 3 months \emph{in general}''.\\[0.3em]
+    \textbf{Decorrelation effect:} same-data models sit at Pearson 0.997+. Single-cutoff vs.\ multi-window drops to \textbf{0.96--0.99} --- enough diversity for the ensemble to work.
+  };
+\end{tikzpicture}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ===================================================================
+% Slide 7 — AR(p) per-customer feature
+% ===================================================================
+\begin{frame}{AR(p) per-customer --- a forecast as a feature}
+\vspace{0.05cm}
+
+\begin{columns}[T,onlytextwidth]
+
+\begin{column}{0.50\textwidth}
+\begin{tikzpicture}
+  \node[draw=primary, line width=0.7pt, fill=lighter, rounded corners=3pt,
+        inner sep=8pt, text width=\textwidth-16pt, align=left, font=\fontsize{8}{10}\selectfont] {%
+    {\bfseries\color{primary}\normalsize What it is}\\[0.35em]
+    Per customer, fit a small linear time-series model on monthly transaction counts and use its 3-month-ahead forecast as one extra feature.\\[0.4em]
+    {\bfseries Lags 1, 2, 3, 12}\\[0.2em]
+    \begin{tabular}{@{}rl@{}}
+      lag 1   & momentum (last month) \\
+      lag 2   & local steadiness \\
+      lag 3   & 3-month baseline \\
+      lag 12  & yearly seasonality \\
+    \end{tabular}\\[0.35em]
+    Recursive 3-step forecast: predict Nov, then use predicted Nov to predict Dec, etc. Sum the 3 $\to$ one number per customer per cutoff.\\[0.3em]
+    \textbf{Fallback} for $<$15 months of history: last-3-months sum.
+  };
+\end{tikzpicture}
+\end{column}
+
+\begin{column}{0.47\textwidth}
+\begin{tikzpicture}
+  \node[draw=accent, line width=1pt, fill=accent!10, rounded corners=3pt,
+        inner sep=8pt, text width=\textwidth-16pt, align=left, font=\fontsize{8}{10}\selectfont] {%
+    {\bfseries\color{accent}\normalsize The asymmetric bet}\\[0.35em]
+    Standalone, AR(p) is weak --- RMSLE 0.635 vs.\ ensemble 0.378.\\[0.3em]
+    Adding it as an \emph{ensemble member} loses on LB (weak component drags the average).\\[0.3em]
+    Adding it as a \emph{feature} to a tree:\\[0.2em]
+    $\bullet$\;\textbf{Worst case:} tree never splits on it $\Rightarrow$ no change.\\[0.15em]
+    $\bullet$\;\textbf{Best case:} tree finds a recursive-forecast pattern its existing features can't construct $\Rightarrow$ small win.\\[0.35em]
+    \textbf{Result on LB: $+0.00035$ improvement.}\\[0.4em]
+    {\bfseries\color{primary}MLP gets the opposite treatment.} Dense layers can't ignore redundant inputs the way trees can. Adding it to the MLP lost 0.0006 on LB --- so the MLP doesn't receive it.
+  };
+\end{tikzpicture}
+\end{column}
+
+\end{columns}
+\end{frame}
+
+% ===================================================================
+% Slide 8 — The 7-model ensemble
+% ===================================================================
+\begin{frame}{The 7-model ensemble --- balanced clusters, no learned weights}
+\vspace{0.05cm}
+
+\begin{center}
+\scalebox{0.85}{%
+\begin{tikzpicture}[font=\scriptsize, node distance=0.4cm]
+
+  \node[flowbox, minimum width=2.9cm, minimum height=1.0cm] (l7) {\textbf{LightGBM}\\\fontsize{6.5}{8}\selectfont single-cutoff +\,arp};
+  \node[flowbox, right=of l7, minimum width=2.9cm, minimum height=1.0cm] (l8) {\textbf{CatBoost}\\\fontsize{6.5}{8}\selectfont single-cutoff +\,arp};
+  \node[flowbox, right=of l8, minimum width=2.9cm, minimum height=1.0cm] (l10) {\textbf{XGBoost}\\\fontsize{6.5}{8}\selectfont single-cutoff +\,arp};
+
+  \node[fit=(l7)(l10), draw=primary, line width=1pt, dashed, rounded corners=4pt,
+        inner sep=7pt,
+        label={[primary, font=\scriptsize\bfseries]above:Single-cutoff trio --- 463 features, cutoff 2015-10-31}] (trio) {};
+
+  \node[flowbox, below=1.8cm of l7, minimum width=2.6cm, minimum height=1.0cm] (l14) {\textbf{LightGBM}\\\fontsize{6.5}{8}\selectfont multi-window +\,arp};
+  \node[flowbox, right=of l14, minimum width=2.6cm, minimum height=1.0cm] (l16) {\textbf{CatBoost}\\\fontsize{6.5}{8}\selectfont multi-window +\,arp};
+  \node[flowbox, right=of l16, minimum width=2.6cm, minimum height=1.0cm] (l17) {\textbf{XGBoost}\\\fontsize{6.5}{8}\selectfont multi-window +\,arp};
+  \node[flowboxacc, right=of l17, minimum width=2.6cm, minimum height=1.0cm] (l18) {\textbf{MLP}\\\fontsize{6.5}{8}\selectfont multi-window \emph{(no arp)}};
+
+  \node[fit=(l14)(l18), draw=primary, line width=1pt, dashed, rounded corners=4pt,
+        inner sep=7pt,
+        label={[primary, font=\scriptsize\bfseries]below:Multi-window quad --- 466 features, 4 stacked cutoffs}] (quad) {};
+
+  \node[flowboxhi, right=1.4cm of l10, minimum width=3.2cm, minimum height=2.0cm,
+        yshift=-1.4cm] (out) {\large\textbf{Final ensemble}\\[0.15em]
+    \scriptsize $0.5 \times \overline{\text{trio}}$\\
+    \scriptsize $+\;0.5 \times \overline{\text{quad}}$\\[0.15em]
+    \fontsize{7}{8}\selectfont\itshape zero learned weights};
+
+  \draw[arrow] (trio.east) -- (out.north west);
+  \draw[arrow] (quad.east) -- (out.south west);
+
+\end{tikzpicture}}
+\end{center}
+
+\vspace{0.1em}
+\begin{center}
+\begin{tikzpicture}
+  \node[draw=accent, line width=0.7pt, fill=accent!10, rounded corners=2pt,
+        inner sep=6pt, text width=0.93\textwidth, align=left, font=\fontsize{7.5}{9}\selectfont] {%
+    \textbf{\color{accent}Three sources of diversity:} \textbf{library} (LGBM leaf-wise / CatBoost oblivious / XGBoost level-wise) gives 0.97--0.99 cross-correlation. \textbf{Data} (single-cutoff vs.\ multi-window) gives 0.96--0.98 --- same architecture, different training set. \textbf{Paradigm} (trees vs.\ MLP) gives $\sim$0.97.\\[0.3em]
+    \textbf{\color{accent}Why fixed 0.5/0.5 weights:} learned weights (Nelder-Mead, isotonic calibration, Ridge stacking) all overfit train-customer signals and lost on the actual test set. A balanced cluster mean has zero free parameters --- nothing to overfit.
+  };
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+\end{document}

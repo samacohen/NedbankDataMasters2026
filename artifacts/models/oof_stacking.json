@@ -1,0 +1,20 @@
+{
+  "meta_cv_avg_val_rmsle": 0.3821241597970139,
+  "simple_mean_oof_rmsle": 0.3868033507835113,
+  "meta_improvement_over_simple_mean": 0.0046791909864973835,
+  "meta_feature_importance_gain": {
+    "L14": 0.2801891496235226,
+    "L16": 0.3393481793927404,
+    "L17": 0.3756264698937499,
+    "L18": 0.004836201089987072
+  },
+  "meta_avg_best_iter": 395,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/E60_oof_stack__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/E60_oof_stack__log1p_zindi.csv"
+  },
+  "meta_only_submission": {
+    "raw_local": "artifacts/submissions/L25_meta_only_mw__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L25_meta_only_mw__log1p_zindi.csv"
+  }
+}

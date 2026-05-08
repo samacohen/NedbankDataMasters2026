@@ -1,0 +1,85 @@
+{
+  "windows": [
+    {
+      "label": "2015_01",
+      "cutoff": "2015-01-31"
+    },
+    {
+      "label": "2015_04",
+      "cutoff": "2015-04-30"
+    },
+    {
+      "label": "2015_07",
+      "cutoff": "2015-07-31"
+    },
+    {
+      "label": "2015_10",
+      "cutoff": "2015-10-31"
+    }
+  ],
+  "per_window_counts": {
+    "2015_01": {
+      "before_filter": 11944,
+      "after_filter": 11221,
+      "dropped_zero_history": 723,
+      "target_mean": 141.02495321272613,
+      "target_median": 104.0,
+      "target_zero_frac": 0.004990642545227698
+    },
+    "2015_04": {
+      "before_filter": 11944,
+      "after_filter": 11416,
+      "dropped_zero_history": 528,
+      "target_mean": 144.40697266993692,
+      "target_median": 104.0,
+      "target_zero_frac": 0.005343377715487036
+    },
+    "2015_07": {
+      "before_filter": 11944,
+      "after_filter": 11667,
+      "dropped_zero_history": 277,
+      "target_mean": 144.86123253621327,
+      "target_median": 103.0,
+      "target_zero_frac": 0.0038570326562098224
+    },
+    "2015_10": {
+      "before_filter": 8360,
+      "after_filter": 8355,
+      "dropped_zero_history": 5,
+      "target_mean": 145.04787552363854,
+      "target_median": 102.0,
+      "target_zero_frac": 0.0
+    }
+  },
+  "stacked_train_rows": 42659,
+  "test_rows": 3584,
+  "n_features": 465,
+  "feature_cols_sample_first10": [
+    "txn_count_all",
+    "txn_amount_sum_all",
+    "txn_amount_mean_all",
+    "txn_amount_std_all",
+    "txn_amount_median_all",
+    "txn_abs_amount_sum_all",
+    "txn_abs_amount_mean_all",
+    "txn_abs_amount_max_all",
+    "txn_count_1m",
+    "txn_amount_sum_1m"
+  ],
+  "feature_cols_sample_last10": [
+    "active_days_6m",
+    "active_days_12m",
+    "recency_vs_typical_1m",
+    "recency_vs_typical_3m",
+    "dominant_type_proportion",
+    "second_type_proportion",
+    "last_week_concentration",
+    "last_4w_vs_3m",
+    "cutoff_month",
+    "cutoff_year"
+  ],
+  "added_cutoff_features": [
+    "cutoff_month",
+    "cutoff_year"
+  ]
+}

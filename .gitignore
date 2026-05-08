@@ -20,3 +20,14 @@ artifacts/models/*.joblib
 !artifacts/eda/.gitkeep
 !artifacts/models/.gitkeep
 !artifacts/submissions/.gitkeep
+
+# CatBoost training-time logs (ephemeral, not useful in repo)
+catboost_info/
+
+# LaTeX aux files
+*.aux
+*.synctex.gz
+*.nav
+*.snm
+*.toc
+*.out

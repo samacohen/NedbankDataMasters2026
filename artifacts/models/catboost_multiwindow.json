@@ -1,0 +1,26 @@
+{
+  "params": {
+    "loss_function": "RMSE",
+    "learning_rate": 0.03,
+    "depth": 6,
+    "l2_leaf_reg": 3.0,
+    "min_data_in_leaf": 20,
+    "subsample": 0.85,
+    "rsm": 0.85,
+    "border_count": 254,
+    "verbose": 0,
+    "random_seed": 42,
+    "thread_count": -1,
+    "bootstrap_type": "Bernoulli"
+  },
+  "best_iter_sentinel": 1524,
+  "sentinel_val_rmsle_2015_10": 0.3856185588569025,
+  "averaged_in_bag_val_rmsle_2015_10": 0.29747050909451733,
+  "n_features": 465,
+  "n_seeds_bag": 5,
+  "stacked_train_rows": 42659,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L16_catboost_mw__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L16_catboost_mw__log1p_zindi.csv"
+  }
+}

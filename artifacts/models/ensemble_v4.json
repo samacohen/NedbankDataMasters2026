@@ -1,0 +1,82 @@
+{
+  "E9_avg_4way": {
+    "mean": 138.42337214699185,
+    "median": 101.38930605498672,
+    "min": 2.2106091422120713,
+    "max": 1173.0759205789711,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E9_avg_4way__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E9_avg_4way__log1p_zindi.csv"
+    }
+  },
+  "E10_small_l14": {
+    "mean": 138.33640041005384,
+    "median": 101.32174293057858,
+    "min": 2.2205192151707287,
+    "max": 1086.2995985551597,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E10_small_l14__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E10_small_l14__log1p_zindi.csv"
+    }
+  },
+  "E11_mod_l14": {
+    "mean": 138.39438156801253,
+    "median": 101.25690500129116,
+    "min": 2.213912499864957,
+    "max": 1144.1504799043673,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E11_mod_l14__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E11_mod_l14__log1p_zindi.csv"
+    }
+  },
+  "E12_heavy_l14": {
+    "mean": 138.48065467378348,
+    "median": 101.48228225125092,
+    "min": 2.155034246756436,
+    "max": 1231.8811642143023,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E12_heavy_l14__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E12_heavy_l14__log1p_zindi.csv"
+    }
+  },
+  "E13_e4_plus_l14": {
+    "mean": 138.56716065661013,
+    "median": 101.75852745542106,
+    "min": 2.112478720364536,
+    "max": 1385.632794875618,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E13_e4_plus_l14__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E13_e4_plus_l14__log1p_zindi.csv"
+    }
+  },
+  "E14_geo_mod_l14": {
+    "mean": 138.28205783882723,
+    "median": 101.23671749891787,
+    "min": 2.2014870391110746,
+    "max": 1127.378211911342,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E14_geo_mod_l14__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E14_geo_mod_l14__log1p_zindi.csv"
+    }
+  },
+  "E15_geo_4way": {
+    "mean": 138.30207315208824,
+    "median": 101.35740714004461,
+    "min": 2.197903018499555,
+    "max": 1154.2222911939045,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E15_geo_4way__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E15_geo_4way__log1p_zindi.csv"
+    }
+  },
+  "E16_geo_heavy_l14": {
+    "mean": 138.34890328026634,
+    "median": 101.45894436264163,
+    "min": 2.1429877169231033,
+    "max": 1194.4870262183783,
+    "submission_files": {
+      "raw_local": "artifacts/submissions/E16_geo_heavy_l14__raw_local.csv",
+      "log1p_zindi": "artifacts/submissions/E16_geo_heavy_l14__log1p_zindi.csv"
+    }
+  }
+}

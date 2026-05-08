@@ -1,0 +1,18 @@
+{
+  "params": {
+    "n_estimators": 500,
+    "max_depth": 15,
+    "min_samples_leaf": 20,
+    "min_samples_split": 40,
+    "max_features": 0.7,
+    "bootstrap": true,
+    "n_jobs": -1
+  },
+  "averaged_val_rmsle": 0.35324179950969126,
+  "n_features": 465,
+  "n_seeds": 3,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L21_extratrees__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L21_extratrees__log1p_zindi.csv"
+  }
+}

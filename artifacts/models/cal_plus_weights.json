@@ -1,0 +1,33 @@
+{
+  "raw_oof_e27": 0.37308,
+  "cal_oof_e27_weights": 0.3673779959656895,
+  "cal_oof_equal_weights": 0.36736372718640686,
+  "cal_oof_optimal_weights": 0.365606574593644,
+  "logspace_optimal": 0.08937847218726114,
+  "improvement_e27_vs_baseline": 0.005702004034310537,
+  "improvement_optimal_vs_e27_baseline": 0.007473425406356038,
+  "optimal_weights": {
+    "L7": 0.21973020103604796,
+    "L8": 0.05016112007903726,
+    "L10": 0.053200689804067045,
+    "L14": 0.25876525045711873,
+    "L16": 0.3139827271862261,
+    "L17": 0.07584819989653882,
+    "L18": 0.02831181154096394
+  },
+  "logspace_optimal_weights": {
+    "L7": 0.2637462650111338,
+    "L8": 0.13718825974282955,
+    "L10": 0.0038126224823952634,
+    "L14": 0.26867800422302435,
+    "L16": 0.26067117762560954,
+    "L17": 0.0659036709150074,
+    "L18": 2.6518031917335645e-18
+  },
+  "submissions": {
+    "E90_cal_plus_optweights": "artifacts/submissions/E90_cal_plus_optweights__log1p_zindi.csv",
+    "E91_cal_plus_eq": "artifacts/submissions/E91_cal_plus_eq__log1p_zindi.csv",
+    "E92_cal_plus_e27wts": "artifacts/submissions/E92_cal_plus_e27wts__log1p_zindi.csv",
+    "E93_logblend_cal": "artifacts/submissions/E93_logblend_cal__log1p_zindi.csv"
+  }
+}

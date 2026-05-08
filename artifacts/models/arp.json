@@ -1,0 +1,19 @@
+{
+  "lags": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "target_len_months": 3,
+  "min_fit_obs": 15,
+  "cutoff": "2015-10-31",
+  "train_rmsle": 0.6357975347727145,
+  "test_pred_mean": 146.36957804746626,
+  "test_pred_median": 103.60025347596972,
+  "test_zero_frac": 0.0033482142857142855,
+  "submission_files": {
+    "raw_local": "artifacts/submissions/L19_arp__raw_local.csv",
+    "log1p_zindi": "artifacts/submissions/L19_arp__log1p_zindi.csv"
+  }
+}
